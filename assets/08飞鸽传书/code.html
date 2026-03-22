@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800&amp;family=Newsreader:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-primary": "#ffb4ac",
+              "on-secondary-fixed-variant": "#474747",
+              "secondary-container": "#e4e2e1",
+              "surface-dim": "#dcdad3",
+              "background": "#fcf9f2",
+              "surface-container-low": "#f6f3ec",
+              "tertiary": "#575858",
+              "secondary-fixed-dim": "#c8c6c5",
+              "outline": "#936e69",
+              "on-tertiary-fixed-variant": "#464747",
+              "on-surface": "#1c1c18",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-primary-fixed-variant": "#92030f",
+              "on-background": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "tertiary-fixed": "#e3e2e2",
+              "on-secondary-container": "#656464",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "primary": "#ac1d1e",
+              "on-primary-fixed": "#410003",
+              "on-error": "#ffffff",
+              "on-secondary": "#ffffff",
+              "surface-tint": "#b52424",
+              "on-surface-variant": "#5e3f3b",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e5e2db",
+              "outline-variant": "#e8bcb6",
+              "inverse-on-surface": "#f3f0e9",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#f1eee7",
+              "primary-fixed": "#ffdad6",
+              "surface-container-high": "#ebe8e1",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary": "#ffffff",
+              "surface": "#fcf9f2",
+              "inverse-surface": "#31312c",
+              "error": "#ba1a1a",
+              "surface-variant": "#e5e2db",
+              "on-error-container": "#93000a",
+              "primary-container": "#cf3833",
+              "secondary": "#5f5e5e",
+              "secondary-fixed": "#e4e2e1",
+              "on-tertiary-container": "#f6f5f5",
+              "on-primary-container": "#fff3f1",
+              "tertiary-container": "#707070"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+@keyframes ink-swirl {
+    0% {
+        transform: rotate(0deg) scale(0.95);
+        opacity: 0.6;
+        } 50% {
+        transform: rotate(180deg) scale(1.05);
+        opacity: 0.9;
+        } 100% {
+        transform: rotate(360deg) scale(0.95);
+        opacity: 0.6;
+        }
+    }
+.enso-ink {
+    animation: ink-swirl 8s infinite linear;
+    filter: blur(1px) contrast(1.2)
+    }
+.xuan-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAxt7xI_e7QTjhFHZXK-3L39J1xjqovxzTjdiDLC7wZfwRG9XxeSULgHiJGCo4voYfiT1sRbV-M9eOHNGLVnRfvYFV_Y0Ej3f3gg71f78Hfkp9CcO_jEivauUB_HVw0QKzxfPDz1Rpv37__LobTRx5w7Q3sGJhYdWjW3Ukz0VZ_KQN6t4wY8_OnE4QgPOVkYW2Ind0isq605IXnHY-g1wxUDGKF4yMt90zy1dxdlR0mzZPV8HFzr1w6am2NOnsiDlM8DyNGD65htK8);
+    background-repeat: repeat
+    }
+.vertical-text {
+    writing-mode: vertical-rl;
+    text-orientation: mixed
+    }
+.brush-mask {
+    mask-image: linear-gradient(to right, black, transparent);
+    -webkit-mask-image: linear-gradient(to right, black, transparent)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body xuan-texture selection:bg-primary-container selection:text-on-primary-container min-h-screen overflow-hidden">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<button class="text-[#ac1d1e] dark:text-[#e01111] transition-all active:opacity-70 active:scale-95">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<h1 class="font-['Epilogue'] uppercase tracking-widest text-2xl font-bold text-[#ac1d1e] dark:text-[#e01111]">
+            墨香缘
+        </h1>
+<button class="text-[#ac1d1e] dark:text-[#e01111] transition-all active:opacity-70 active:scale-95">
+<span class="material-symbols-outlined text-2xl">history_edu</span>
+</button>
+<!-- Separation Logic Gradient -->
+<div class="absolute bottom-[-16px] left-0 right-0 bg-gradient-to-b from-[#f1eee7] to-transparent h-4"></div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex flex-col items-center justify-center min-h-screen px-8 relative">
+<!-- Background Atmospheric Element (Asymmetric) -->
+<div class="absolute top-24 right-[-20px] opacity-10 pointer-events-none">
+<span class="text-[12rem] font-headline font-extrabold text-on-surface select-none rotate-12">魂</span>
+</div>
+<!-- The Enso Matchmaking Ring -->
+<div class="relative w-64 h-64 md:w-80 md:h-80 flex items-center justify-center">
+<!-- Outer Diffused Glow -->
+<div class="absolute inset-0 bg-primary/5 rounded-full blur-3xl"></div>
+<!-- Rotating Ink Enso -->
+<div class="enso-ink w-full h-full border-[12px] border-on-surface/80 rounded-full border-t-transparent border-l-transparent flex items-center justify-center">
+<!-- Inner Decorative Ring -->
+<div class="w-[85%] h-[85%] border-2 border-dashed border-outline/20 rounded-full"></div>
+</div>
+<!-- Central Cinnabar Seal (Matchmaking Progress Indicator) -->
+<div class="absolute flex flex-col items-center">
+<div class="w-16 h-16 bg-primary flex items-center justify-center shadow-[0_0_20px_rgba(172,29,30,0.2)]">
+<span class="text-on-primary font-headline text-2xl font-bold">待</span>
+</div>
+<div class="mt-4">
+<span class="text-primary font-body italic tracking-widest text-sm">寻觅中...</span>
+</div>
+</div>
+</div>
+<!-- Loading Calligraphy -->
+<div class="mt-20 text-center max-w-xs">
+<p class="font-body text-xl md:text-2xl text-on-surface tracking-[0.2em] leading-relaxed italic">
+                正在飞鸽传书...
+            </p>
+<div class="mt-6 flex flex-col items-center gap-2">
+<div class="h-[1px] w-12 bg-outline/30"></div>
+<p class="font-label text-secondary text-sm tracking-widest uppercase">Summoning Heroes to the Bamboo Forest</p>
+</div>
+</div>
+<!-- Vertical Status Indicator (Right Side) -->
+<div class="fixed right-8 top-1/2 -translate-y-1/2 hidden md:block">
+<div class="vertical-text flex items-center gap-4 text-on-surface-variant/40 font-label tracking-[0.5em] text-xs">
+<span>江湖路远 · 志趣相投</span>
+<div class="h-16 w-[1px] bg-outline-variant/30"></div>
+<span class="text-primary font-bold">壹伍贰位 游侠在线</span>
+</div>
+</div>
+<!-- Aesthetic Brush Decoration -->
+<div class="absolute bottom-24 left-10 opacity-20 pointer-events-none hidden lg:block">
+<img class="w-48 h-auto grayscale brightness-75" data-alt="Abstract minimalist black ink wash landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjwqlAvm36kCnqD7DZ6ffnxXWWlQpPH3TrMZ4B7NGTtXZMNniwwcsYWsAKV6epgyVSD6yd_Og-a2LCvKz4nTqZ4FbO_EG1txcr6Dt1EQ0LosxUf-3zp6Q7_OKIQc5mVqeqkrYexR9f83vHtTQ6CLTbQOnobAZIXP8hls_K82nNyHsIFAVuX1O556_5qdzvokqxMU5rIbZ5vBMrQ7PRpTyraQlaeplhMRD7Z8rfnSzpGlk6aeAuUtmxxX-5Yhx3uZbNq4fU8KVpeK8"/>
+</div>
+</main>
+<!-- Bottom Action Shell (Filtered for Focus) -->
+<!-- The prompt implies a focused matchmaking screen, but we provide the mandated nav skeleton as requested by JSON -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-end pb-4 pt-2 px-2 bg-[#fcf9f2] dark:bg-[#1a1a1a] border-t border-[#e8bcb6]/20 shadow-[0_-10px_30px_rgba(0,0,0,0.04)]">
+<!-- 道场 -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a0a0a0] w-16 h-16 transition-all hover:bg-[#f1eee7] active:scale-110 duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[10px] mt-1 font-body">道场</span>
+</div>
+<!-- 武学 (Active) -->
+<div class="flex flex-col items-center justify-center bg-[#ac1d1e] text-[#fcf9f2] w-16 h-16 -translate-y-2 rotate-2 shadow-lg transition-all active:scale-110 duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">search</span>
+<span class="text-[10px] mt-1 font-body font-bold">武学</span>
+</div>
+<!-- 藏经 -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a0a0a0] w-16 h-16 transition-all hover:bg-[#f1eee7] active:scale-110 duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+<span class="text-[10px] mt-1 font-body">藏经</span>
+</div>
+<!-- 客栈 -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a0a0a0] w-16 h-16 transition-all hover:bg-[#f1eee7] active:scale-110 duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">groups</span>
+<span class="text-[10px] mt-1 font-body">客栈</span>
+</div>
+<!-- 静修 -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a0a0a0] w-16 h-16 transition-all hover:bg-[#f1eee7] active:scale-110 duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">person</span>
+<span class="text-[10px] mt-1 font-body">静修</span>
+</div>
+</nav>
+<!-- Cancel Matchmaking Button (Task-Focused) -->
+</body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1b1c1c",
+              "secondary-fixed": "#e4e2e1",
+              "on-error": "#ffffff",
+              "on-primary-fixed": "#410003",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "tertiary-container": "#707070",
+              "secondary-container": "#e4e2e1",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f3f0e9",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "primary-container": "#cf3833",
+              "surface-container-high": "#ebe8e1",
+              "on-background": "#1c1c18",
+              "surface-dim": "#dcdad3",
+              "surface-container-low": "#f6f3ec",
+              "secondary": "#5f5e5e",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-container": "#656464",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#5e3f3b",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-variant": "#e5e2db",
+              "on-tertiary": "#ffffff",
+              "background": "#fcf9f2",
+              "surface-container-highest": "#e5e2db",
+              "tertiary-fixed": "#e3e2e2",
+              "on-primary-container": "#fff3f1",
+              "surface-tint": "#b52424",
+              "inverse-primary": "#ffb4ac",
+              "outline-variant": "#e8bcb6",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-container": "#f6f5f5",
+              "on-surface": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "inverse-surface": "#31312c",
+              "tertiary": "#575858",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "surface": "#fcf9f2"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed {
+    box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.08)
+    }
+.xuan-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBaQLx693AdFPslahqfztxzsaeO2tbAaz0eoWhiBmPEx3GCOOs6BzHKgnzmhnqDNe3brwOs2fsJnWLbXBp09x20faCYYtlBVeFFzjpcB9Ty4567Go2JuBtXSktKFyykgruS-7VB0XrhiCfU4tSSd7aQ9gvry73rcBZBJZ9cN5exLwr0hgZQefjErlQnippnyrMUjxPLKw0-mJDu_EscyzYDUNRq6jfJSn7IHYjZo1AeKQqt8rEIDPMe6WCBj8SVGBt8pul1baXOrb0)
+    }
+.vertical-rl {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#fcf9f2] dark:bg-stone-900">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="menu">menu</span>
+<h1 class="text-2xl font-black text-[#ac1d1e] dark:text-[#ef4444] tracking-tighter font-headline">墨香武林</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="history_edu">history_edu</span>
+</div>
+</header>
+<div class="fixed top-16 w-full h-4 bg-gradient-to-b from-stone-200/50 to-transparent z-40"></div>
+<!-- Main Canvas -->
+<main class="pt-24 pb-32 px-6 flex flex-col items-center justify-center min-h-screen">
+<!-- The Playing Card / Manuscript Page -->
+<article class="relative w-full max-w-md aspect-[2/3] bg-surface-container-lowest xuan-texture ink-bleed p-8 border border-outline-variant/10 flex flex-col justify-between overflow-hidden">
+<!-- Atmospheric Ink Wash Background (Abstract) -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-full h-full bg-gradient-to-br from-tertiary-container/40 to-transparent blur-3xl"></div>
+<div class="absolute bottom-[-20%] right-[-10%] w-2/3 h-2/3 bg-gradient-to-tl from-primary/20 to-transparent blur-3xl"></div>
+</div>
+<!-- Header Section: Calligraphy '10' -->
+<div class="relative z-10 flex justify-between items-start">
+<div class="flex flex-col items-center">
+<span class="font-headline text-6xl font-black text-primary leading-none tracking-tighter -rotate-3">10</span>
+<span class="material-symbols-outlined text-primary mt-1" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="vertical-rl font-label text-sm tracking-widest text-secondary pt-2">
+                    萬影歸宗 · 壹拾
+                </div>
+</div>
+<!-- Center Illustration: Sunburst of Darts -->
+<div class="relative z-10 flex-grow flex items-center justify-center py-12">
+<div class="relative w-64 h-64">
+<!-- Ten Darts in a Sunburst / Radial Pattern -->
+<!-- Pattern of 10 Material Icons representing "flying darts" -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[0deg] transform origin-bottom h-32">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[36deg] transform origin-bottom h-32 opacity-80">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[72deg] transform origin-bottom h-32 opacity-90">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[108deg] transform origin-bottom h-32 opacity-70">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[144deg] transform origin-bottom h-32 opacity-85">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[180deg] transform origin-bottom h-32 opacity-100">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[216deg] transform origin-bottom h-32 opacity-75">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[252deg] transform origin-bottom h-32 opacity-95">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[288deg] transform origin-bottom h-32 opacity-60">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<div class="absolute top-0 left-1/2 -translate-x-1/2 rotate-[324deg] transform origin-bottom h-32 opacity-80">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+<!-- Inner Ink Splatter Visual -->
+<div class="absolute inset-0 m-auto w-16 h-16 bg-primary/10 rounded-full blur-xl"></div>
+</div>
+</div>
+<!-- Bottom Section: Titles & Button -->
+<div class="relative z-10 space-y-4">
+<div class="border-l-4 border-primary pl-4">
+<h2 class="font-headline text-3xl font-black text-on-surface tracking-tight uppercase">TEN THOUSAND SHADOWS</h2>
+<p class="font-body italic text-lg text-secondary mt-1">"A rain of steel that blocks the sun"</p>
+</div>
+<div class="flex justify-between items-end">
+<button class="bg-primary hover:bg-primary/90 text-on-primary px-8 py-4 font-headline text-sm tracking-widest active:scale-95 transition-all shadow-lg">
+                        COLLECT MANUSCRIPT
+                    </button>
+<!-- Decorative Cinnabar Seal -->
+<div class="w-12 h-12 border-2 border-primary flex items-center justify-center p-1 bg-surface-container-low">
+<div class="w-full h-full bg-primary flex items-center justify-center">
+<span class="text-on-primary font-headline text-xs">影</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Inverted '10' for Card Layout -->
+<div class="absolute bottom-8 right-8 rotate-180 flex flex-col items-center opacity-20">
+<span class="font-headline text-4xl font-black text-primary leading-none tracking-tighter">10</span>
+<span class="material-symbols-outlined text-primary text-sm" data-icon="near_me" style="font-variation-settings: 'FILL' 1;">near_me</span>
+</div>
+</article>
+<!-- Meta Info / Description -->
+<section class="mt-12 max-w-md w-full text-center space-y-4 px-4">
+<h3 class="font-headline text-sm tracking-[0.3em] text-primary uppercase">Secret Technique Description</h3>
+<p class="font-body text-on-surface-variant text-base leading-relaxed">
+                The user launches ten quicksilver needles with such speed that the air begins to hum. Each needle creates a ghost-image in the eye of the beholder, making ten appear as ten thousand. There is no escape from the shadow.
+            </p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2] dark:bg-stone-900">
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-newsreader italic text-xs">卷轴</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] scale-110">
+<span class="material-symbols-outlined" data-icon="Cyclone">cyclone</span>
+<span class="font-newsreader italic text-xs">绝学</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-newsreader italic text-xs">集市</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined" data-icon="castle">castle</span>
+<span class="font-newsreader italic text-xs">隐世</span>
+</div>
+</nav>
+<div class="fixed bottom-16 left-0 w-full h-4 bg-gradient-to-t from-stone-200/50 to-transparent z-40"></div>
+</body></html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;0,900;1,900&amp;family=Newsreader:ital,wght@0,300;0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#575858",
+              "surface-container-highest": "#e5e2db",
+              "outline-variant": "#e8bcb6",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "tertiary-container": "#707070",
+              "surface": "#fcf9f2",
+              "surface-container-low": "#f6f3ec",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4ac",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "secondary-fixed-dim": "#c8c6c5",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "surface-container": "#f1eee7",
+              "primary-fixed": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "surface-container-high": "#ebe8e1",
+              "on-surface": "#1c1c18",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#fff3f1",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-tertiary-container": "#f6f5f5",
+              "surface-dim": "#dcdad3",
+              "tertiary-fixed": "#e3e2e2",
+              "inverse-surface": "#31312c",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed-shadow {
+    box-shadow: 0 30px 60px -15px rgba(28, 28, 24, 0.08)
+    }
+.paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBVIyuxAJSndi0eQbN2oRvoEElzQotDxTIX1cHhTr-8WeaUapOgNAhHmZ37LbnKUR0PJsYT62xMa1MmO9Ju7cxaR_TlZwUU_3XMuGQYkAvKsiENRB7po-eZlx_akmJDE2BfjfvPV3OQhPBSOh8s97gdU6MKFcjupins-jXyiq4VpRNC8-k2mJ_o8BuEl4_sG8tr6-a_9pwriepk8IfjLYWAipB23OQZZGULpJbWuw8LJsjwLtR5zB3R_7pQV4vWAE8N6TIpjuSclm4)
+    }
+.writing-vertical {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-20 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]">menu</span>
+</button>
+</div>
+<h1 class="font-['Epilogue'] font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] dark:text-[#ef4444] rotate-[-2deg]">WUXIA MANUSCRIPT</h1>
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]">history_edu</span>
+</button>
+</div>
+<!-- Separation Logic Gradient -->
+<div class="absolute bottom-[-16px] left-0 w-full bg-gradient-to-b from-[#f1eee7] to-transparent h-4 pointer-events-none"></div>
+</header>
+<main class="pt-28 pb-32 px-6 max-w-screen-xl mx-auto paper-texture">
+<!-- Character Display Section (The Living Scroll) -->
+<div class="relative grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Left Margin: Vertical Metadata -->
+<div class="hidden md:flex md:col-span-1 flex-col items-center pt-12">
+<div class="writing-vertical font-label text-secondary text-sm tracking-widest uppercase opacity-60">
+                    朱莲派 · Hearts · Archive
+                </div>
+<div class="mt-8 w-px h-32 bg-outline/20"></div>
+<div class="mt-8 text-primary font-black text-4xl rotate-[-3deg]">Q</div>
+</div>
+<!-- Central Hero: The Manuscript Card -->
+<div class="md:col-span-7 relative group">
+<div class="bg-surface-container-lowest p-4 ink-bleed-shadow border-outline-variant/10 border relative overflow-hidden">
+<!-- Image with rough edge mask logic -->
+<div class="aspect-[3/4] relative bg-surface-container overflow-hidden">
+<img alt="Enchantress with red lotus petals in ink style" class="w-full h-full object-cover opacity-90 grayscale-[0.2] contrast-[1.1]" data-alt="Beautiful deadly enchantress manipulating a storm of flying red lotus petals in cinnabar ink style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnNJOHyJy5deQP7mzI6CrJY4tYv6X99Q20wCjanx5mHvBuEdg5KU1fqh1Pv7xdTXoZtMryTehTJiu7GXJPjyDtE8EO-66XD7f-usDlKieDaVyNFV-M13wePI7wwhzuvC4DdWgkbHUTKZ3BWJa16dFHivsdDZlIK9hy6wowslXyZkixgPTcfcydXqGFWO4pwLOuI4wCcaXwWycvSxZRrIeZiQpC547m407AqhPej0ZiIder8nXnq03JljJl-hJ8EOuQKGuJZipfkd8"/>
+<!-- Artistic Overlays -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent pointer-events-none"></div>
+<div class="absolute top-6 left-6 text-surface-container-lowest drop-shadow-md">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+</div>
+<!-- Decorative Signature Seal -->
+<div class="absolute bottom-10 right-10 w-16 h-16 bg-primary flex items-center justify-center text-on-primary font-black text-2xl shadow-lg rotate-3 z-10">
+                        朱
+                    </div>
+</div>
+</div>
+<!-- Right Side: Narrative & Legend -->
+<div class="md:col-span-4 flex flex-col justify-center h-full pt-8 md:pt-20 space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline font-black text-6xl md:text-7xl leading-none text-on-surface tracking-tighter uppercase">
+                        红莲妖姬
+                    </h2>
+<h3 class="font-body italic text-2xl text-primary border-l-4 border-primary pl-4">
+                        Lotus Enchantress
+                    </h3>
+</div>
+<div class="space-y-6">
+<p class="font-body text-xl leading-relaxed text-on-surface-variant">
+                        She commands the <span class="text-primary font-bold">Hearts</span> of the void. Her presence is a storm of cinnabar ink, where every petal is a blade and every smile is a snare.
+                    </p>
+<div class="py-6 border-y border-outline-variant/20 italic text-secondary font-body text-lg">
+                        "Beauty is but a thorn in the heart of the void."
+                    </div>
+</div>
+<!-- Action Button: Collect Manuscript -->
+<div class="pt-8">
+<button class="w-full bg-primary text-on-primary font-body text-xl py-6 flex items-center justify-center gap-4 hover:opacity-90 active:scale-[0.98] transition-all group">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">auto_stories</span>
+                        Collect Manuscript
+                    </button>
+</div>
+</div>
+</div>
+<!-- Secondary Info: Ink Techniques (Bento Style) -->
+<section class="mt-32 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="p-8 bg-surface-container border-l-2 border-primary">
+<span class="material-symbols-outlined text-primary mb-4" data-weight="fill">brush</span>
+<h4 class="font-headline font-bold text-lg mb-2">Ink Techniques</h4>
+<p class="font-body text-secondary">The "Living Scroll" effect uses energetic brushstrokes and misty ink wash transitions to depict her deadly beauty.</p>
+</div>
+<div class="p-8 bg-surface-container">
+<span class="material-symbols-outlined text-primary mb-4">palette</span>
+<h4 class="font-headline font-bold text-lg mb-2">Cinnabar Seals</h4>
+<p class="font-body text-secondary">The Red Lotus mark serves as a signature seal, grounding the airy composition with high-importance cinnabar tones.</p>
+</div>
+<div class="p-8 bg-surface-container">
+<span class="material-symbols-outlined text-primary mb-4">fort</span>
+<h4 class="font-headline font-bold text-lg mb-2">The Great Sects</h4>
+<p class="font-body text-secondary">As a master of the 朱莲派 (Hearts) Clan, she represents the most volatile of the archival manuscripts.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 h-24 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<!-- Separation Logic Gradient -->
+<div class="absolute top-[-24px] left-0 w-full bg-gradient-to-t from-[#f1eee7] to-transparent h-6 pointer-events-none"></div>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">playing_cards</span>
+<span class="font-['Newsreader'] italic text-xs">Deck</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">groups</span>
+<span class="font-['Newsreader'] italic text-xs">Clans</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] font-bold active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-['Newsreader'] italic text-xs">Manuscript</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-['Newsreader'] italic text-xs">Lore</span>
+</a>
+</nav>
+</body></html>

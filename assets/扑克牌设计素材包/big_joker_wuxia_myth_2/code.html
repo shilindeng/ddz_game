@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#92030f",
+              "on-error": "#ffffff",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-dim": "#dcdad3",
+              "inverse-surface": "#31312c",
+              "tertiary-fixed": "#e3e2e2",
+              "on-tertiary-container": "#f6f5f5",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-secondary-fixed-variant": "#474747",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-container": "#fff3f1",
+              "on-surface": "#1c1c18",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "primary-fixed": "#ffdad6",
+              "surface-container-high": "#ebe8e1",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "primary": "#ac1d1e",
+              "inverse-primary": "#ffb4ac",
+              "surface-container-low": "#f6f3ec",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#707070",
+              "surface": "#fcf9f2",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "outline-variant": "#e8bcb6",
+              "surface-container-highest": "#e5e2db",
+              "tertiary": "#575858"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .xuan-paper {
+            background-image: 
+                radial-gradient(circle at 50% 50%, rgba(255,255,255,0.4) 0%, transparent 100%),
+                repeating-linear-gradient(45deg, rgba(147, 110, 105, 0.03) 0px, rgba(147, 110, 105, 0.03) 1px, transparent 1px, transparent 10px);
+        }
+        .brush-border {
+            mask-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0 L100 0 L100 100 L0 100 Z' fill='black'/%3E%3C/svg%3E");
+            -webkit-mask-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 1000 1000' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02' numOctaves='5'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='30'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+        }
+        .vertical-rl {
+            writing-mode: vertical-rl;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-white">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-gradient-to-b from-[#fcf9f2] to-[#f1eee7] dark:from-stone-900 dark:to-stone-950">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">menu</span>
+<h1 class="font-headline font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] rotate-[-2deg]">墨迹 WUXIA</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e]">history_edu</span>
+</div>
+</header>
+<main class="min-h-screen pt-24 pb-32 px-6 flex flex-col items-center justify-center max-w-4xl mx-auto">
+<!-- Deck Section Title -->
+<div class="w-full mb-12 flex items-end justify-between border-b border-outline-variant/30 pb-4">
+<div class="flex flex-col">
+<span class="font-headline text-primary font-black uppercase tracking-widest text-sm">Divine Tier</span>
+<h2 class="font-headline text-4xl font-black uppercase italic tracking-tighter">Big Joker</h2>
+</div>
+<div class="vertical-rl font-label text-secondary italic text-sm">
+                武林神话 · 独孤求败
+            </div>
+</div>
+<!-- The Playing Card -->
+<div class="relative w-full max-w-[400px] aspect-[2/3] group">
+<!-- Card Shadow (Ink Bleed Effect) -->
+<div class="absolute inset-0 bg-on-surface/5 blur-[40px] translate-y-8 rounded-none"></div>
+<!-- Card Body -->
+<div class="relative h-full w-full bg-surface-container-lowest xuan-paper overflow-hidden shadow-sm border border-outline-variant/10">
+<!-- Corner Indicators -->
+<div class="absolute top-6 left-6 flex flex-col items-center">
+<span class="font-headline text-primary text-3xl font-black rotate-[-5deg]">J</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">O</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">K</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">E</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">R</span>
+<div class="w-6 h-6 bg-primary mt-4 flex items-center justify-center">
+<span class="text-[10px] text-white font-bold">武</span>
+</div>
+</div>
+<div class="absolute bottom-6 right-6 flex flex-col items-center rotate-180">
+<span class="font-headline text-primary text-3xl font-black rotate-[-5deg]">J</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">O</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">K</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">E</span>
+<span class="font-headline text-primary text-2xl font-black -mt-1">R</span>
+<div class="w-6 h-6 bg-primary mt-4 flex items-center justify-center">
+<span class="text-[10px] text-white font-bold">武</span>
+</div>
+</div>
+<!-- Main Art Canvas -->
+<div class="absolute inset-0 flex items-center justify-center p-12">
+<div class="relative w-full h-full">
+<!-- Background Ink Splatter -->
+<div class="absolute top-1/4 left-1/4 w-48 h-48 bg-on-surface/5 rounded-full blur-3xl"></div>
+<!-- Illustration Placeholder -->
+<div class="relative z-10 w-full h-full brush-border bg-surface-container flex items-center justify-center overflow-hidden">
+<img alt="Legendary grandmaster ink painting" class="w-full h-full object-cover mix-blend-multiply opacity-90 contrast-125 grayscale" data-alt="Ink wash painting of a wuxia master on a flying sword with red cinnabar accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAA81ZuARPuYZXTUcFiHSng0MUw0YbwPwnhQSgKNYJpZiEvzEOjJudD7tZBB31_ysqhzOFcf0ZxKB-DdjY_GqvcFN3bAc41gLJEoa3tAWdcLseDmxqUs-ya-jH5d9CW5bOQCjRQCMsaX8VSXTReAhMBK9C4_JskvZsELckVh03XrPjRPyY94Ezq6W6Vg5SxN0VYAUC5Lo8S6gSwnZi8Vc3_mG3TFL3DucD0PFtPwBJxUMyMplhRJasblVNvtHDlBYxFuSE2vBSbTdQ"/>
+<!-- Overlaying Brushstrokes (CSS Gradients) -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent"></div>
+<!-- Calligraphy Overlay -->
+<div class="absolute top-8 right-8 vertical-rl p-4 bg-white/40 backdrop-blur-sm border border-white/50">
+<p class="font-label text-primary text-2xl font-bold tracking-[0.5em]">武林神话</p>
+</div>
+</div>
+<!-- Cinnabar Seal (Signature) -->
+<div class="absolute bottom-4 left-4 w-12 h-12 bg-primary flex items-center justify-center shadow-lg transform hover:scale-110 transition-transform">
+<span class="text-white text-xl font-headline font-black">神</span>
+</div>
+</div>
+</div>
+<!-- Texture Overlays -->
+<div class="absolute inset-0 pointer-events-none opacity-20 mix-blend-overlay bg-[url('https://www.transparenttextures.com/patterns/parchment.png')]"></div>
+</div>
+</div>
+<!-- Card Description -->
+<div class="mt-16 w-full grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-4">
+<h3 class="font-headline text-xl font-bold text-primary italic underline underline-offset-8">THE GRANDMASTER'S AURA</h3>
+<p class="font-body text-secondary text-lg leading-relaxed">
+                    A design that captures the ephemeral nature of the <span class="text-on-surface font-bold">Grandmaster</span>. The ink is heavy, deliberate, and explosive—reflecting the violent grace of a final strike. The flying sword is not just a weapon, but an extension of the soul's calligraphy.
+                </p>
+</div>
+<div class="flex flex-col justify-center space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-[2px] bg-primary"></div>
+<span class="font-label text-sm uppercase tracking-widest text-secondary">Card No. 53 (Divine Tier)</span>
+</div>
+<div class="flex gap-4">
+<button class="bg-primary text-white font-headline px-8 py-3 text-sm tracking-widest hover:opacity-90 active:scale-95 transition-all">
+                        ACQUIRE SCROLL
+                    </button>
+<button class="border border-outline text-on-surface font-headline px-8 py-3 text-sm tracking-widest hover:bg-surface-variant active:scale-95 transition-all">
+                        VIEW LORE
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2]/95 dark:bg-stone-900/95 backdrop-blur-sm shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors">
+<span class="material-symbols-outlined" data-icon="style">style</span>
+<span class="font-label text-xs italic">Decks</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#ac1d1e] text-white p-3 shadow-[4px_4px_0px_#5f5e5e] translate-y-1">
+<span class="material-symbols-outlined" data-icon="GiSwordsEmblem">swords</span>
+<span class="font-label text-xs italic">Martial</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors">
+<span class="material-symbols-outlined" data-icon="GiInkSwirl">architecture</span>
+<span class="font-label text-xs italic">Archive</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors">
+<span class="material-symbols-outlined" data-icon="person_pin">person_pin</span>
+<span class="font-label text-xs italic">Master</span>
+</div>
+</nav>
+<!-- Decoration Decals -->
+<div class="fixed top-1/2 -left-12 -translate-y-1/2 pointer-events-none opacity-5 rotate-90">
+<h2 class="font-headline text-[12rem] font-black uppercase text-secondary">WUXIA</h2>
+</div>
+</body></html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>墨迹 WUXIA - Hearts King</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,900;1,900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#92030f",
+              "on-error": "#ffffff",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-dim": "#dcdad3",
+              "inverse-surface": "#31312c",
+              "tertiary-fixed": "#e3e2e2",
+              "on-tertiary-container": "#f6f5f5",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-secondary-fixed-variant": "#474747",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-container": "#fff3f1",
+              "on-surface": "#1c1c18",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "primary-fixed": "#ffdad6",
+              "surface-container-high": "#ebe8e1",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "primary": "#ac1d1e",
+              "inverse-primary": "#ffb4ac",
+              "surface-container-low": "#f6f3ec",
+              "on-tertiary": "#ffffff",
+              "tertiary-container": "#707070",
+              "surface": "#fcf9f2",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "outline-variant": "#e8bcb6",
+              "surface-container-highest": "#e5e2db",
+              "tertiary": "#575858"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed-shadow {
+    box-shadow: 0 20px 50px -12px rgba(28, 28, 24, 0.08)
+    }
+.xuan-paper {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCw9NSiiI5bPg7wNTo2dZO1wtogBf6mvYzoSakSr9ibA1aLifa0NfV0MeDNYauo-PASfNkzVtMYEjroCKcXQVZq9_a_U9T1_148uku62dONCBn8ME22xPe8YdY9YLJyM6CyyooDtgYAk5kZ9fh9boqoEnDAgjMigfAD9vjRAerYGVi_H2GiOzq9UWUgqriCnAtLlx5asCz9LAPAAjvfE8QnoLKe4KsgP1FVp1g5KltLfzRwU3jZkLISCLrg4vvHAef1hP6ZmJ_l_ls)
+    }
+.writing-vertical {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-gradient-to-b from-[#fcf9f2] to-[#f1eee7] dark:from-stone-900 dark:to-stone-950 border-none">
+<div class="flex items-center gap-4">
+<button class="hover:opacity-80 transition-opacity duration-300 active:scale-95 text-[#ac1d1e] dark:text-[#b52424]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] dark:text-[#b52424] rotate-[-2deg]">墨迹 WUXIA</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity duration-300 active:scale-95 text-[#ac1d1e] dark:text-[#b52424]">
+<span class="material-symbols-outlined">history_edu</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 flex flex-col items-center min-h-screen">
+<!-- Card Container: Asymmetric Editorial Layout -->
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<!-- Left Metadata: Vertical Orientation -->
+<div class="hidden md:flex md:col-span-2 flex-col items-end pt-12">
+<div class="writing-vertical font-headline text-4xl font-black text-outline opacity-20 select-none">
+                    HEARTS KING 
+                </div>
+<div class="mt-8 flex flex-col items-center gap-4">
+<div class="w-12 h-12 bg-primary flex items-center justify-center text-white font-headline text-xl">
+                        魔
+                    </div>
+<div class="h-24 w-px bg-outline/30"></div>
+</div>
+</div>
+<!-- Main Card Canvas: The Living Scroll -->
+<div class="md:col-span-7 flex justify-center">
+<div class="relative w-full aspect-[2/3] max-w-sm bg-surface-container-lowest xuan-paper ink-bleed-shadow border-[12px] border-surface-container overflow-hidden group">
+<!-- Corner Indicators -->
+<div class="absolute top-6 left-6 flex flex-col items-center text-primary">
+<span class="font-headline text-4xl font-black leading-none">K</span>
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute bottom-6 right-6 flex flex-col items-center text-primary rotate-180">
+<span class="font-headline text-4xl font-black leading-none">K</span>
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<!-- Main Ink Subject -->
+<div class="absolute inset-0 flex items-center justify-center p-12">
+<div class="relative w-full h-full">
+<!-- Artistic Background Splash -->
+<div class="absolute -top-10 -right-10 w-48 h-48 rounded-full bg-primary/5 blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 rounded-full bg-secondary/5 blur-3xl"></div>
+<!-- Central Figure Illustration -->
+<div class="w-full h-full relative overflow-hidden">
+<img alt="Demonic Cult Leader in heavy red ink strokes" class="w-full h-full object-cover mix-blend-multiply opacity-90 grayscale contrast-125" data-alt="Wuxia character portrait in traditional red ink wash painting style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBckDdKD1uV8t3utVLyZlju6Ns656mX43tMKo2lFwgTDe1dsHLitH3pVC-g4npAJarSmuM4QN6N7XEFlFh5WYlMd_cqR-BCnJ0IjD5nmJ2SqV8wlmx_2SpaXXMwd8D8LvaaiYEAkh4Y-dEjxmHWDzNw6Xv8xVTzMnsVi1JB6Kxq6UwA7OBmUG5R1GgDQnmEYFrjT8OF8zqjchf8Y_JrKTs0pHURYgMGWk3q1VxW2hI6fV44dBqeKyZICfWKYrQpVeDjQqBFy4LtWC4"/>
+<!-- Decorative Brushstroke Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent pointer-events-none"></div>
+</div>
+</div>
+</div>
+<!-- Signature Seal -->
+<div class="absolute bottom-16 left-12">
+<div class="w-10 h-10 bg-primary flex items-center justify-center text-white text-xs font-headline font-bold">
+                            教主
+                        </div>
+</div>
+<!-- Floating Inner Chi Effect (Minimalist) -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4/5 h-4/5 border border-primary/10 rounded-full scale-110 opacity-0 group-hover:opacity-100 transition-all duration-700"></div>
+</div>
+</div>
+<!-- Right Description Cluster -->
+<div class="md:col-span-3 flex flex-col gap-8">
+<div class="space-y-4">
+<h2 class="font-headline text-4xl font-black text-primary leading-none">魔教教主</h2>
+<p class="font-body text-lg text-secondary italic leading-relaxed">
+                        "The Demon Lord of the Cinnabar Realm. A strike of his palm turns the snow into steam."
+                    </p>
+</div>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface-variant">Technique: Blood Lotus Palm</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-2 h-2 bg-primary"></div>
+<span class="font-label text-sm uppercase tracking-widest text-on-surface-variant">Element: Cinnabar Fire</span>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="pt-8">
+<button class="w-full bg-primary text-white py-4 font-body text-xl tracking-widest hover:bg-on-primary-fixed-variant transition-colors duration-300 relative group overflow-hidden">
+<span class="relative z-10">COLLECT SCROLL</span>
+<div class="absolute inset-0 bg-white/10 -translate-x-full group-hover:translate-x-0 transition-transform duration-500"></div>
+</button>
+<button class="w-full mt-4 border border-outline/30 py-4 font-label text-sm uppercase tracking-[0.2em] text-secondary hover:bg-surface-container transition-colors">
+                        View Full Deck
+                    </button>
+</div>
+</div>
+</div>
+<!-- Decorative Section Divider -->
+<div class="w-full max-w-4xl my-16 h-px bg-gradient-to-r from-transparent via-outline/20 to-transparent"></div>
+<!-- Bento Grid: Secondary Characters -->
+<div class="w-full max-w-4xl grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="col-span-2 aspect-square bg-surface-container p-6 relative group overflow-hidden">
+<img alt="Ink texture abstract" class="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-multiply" data-alt="Abstract red and black ink splash background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWZnHUR98cokj8-B6FiFlLt_zDDHUC-F_-Eac9YVf0WgoKlNVjeSHn2yZqRHkttI11x37R8p1B2Tvq6Qeh34GhCqQmCUzE_Xe_8JXUD7_jhy1EqGpT7iiX7qUOF6jOaXV_vA4kiDlTN6lPwKhrdhg710RhQ4XykPXV4hSy3Gk-oSzp7_tbWKMeoy6XXwBxxtkphQxkCqOxz0nYVPdUDBmdwamwttGaoMORflD0pTWXAk7rzLnm-mzBzYiMO-X8g1HA7wrB7JtGPJI"/>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div class="font-headline text-xs text-primary font-black uppercase tracking-widest">Featured Suit</div>
+<div class="font-headline text-5xl font-black text-on-surface opacity-10">HEARTS</div>
+<div class="font-body text-sm text-secondary">A collection of masters who walk the path of passion and destruction.</div>
+</div>
+</div>
+<div class="aspect-[2/3] bg-surface-container-high relative overflow-hidden group">
+<img alt="Abstract gradient" class="absolute inset-0 w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 transition-all duration-500" data-alt="Warm abstract brushstroke pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ4LIrd7OCvVOWwya4-WFmkFr8CVawGiOfmfBMuRy7ueTZ5oNms0mizpgnLOMpvEV624X2vGp1yd7xKNgL4mUIdFeq9rKuXHGmNdT6UeFDbkTpLzh_7JcgYiShZ3V4RI16m9Wu82TZANnTNAADWLd0JCrRMQ3FsPkvBgxTrZUnHXzKbYLvTkxsmpM63YP0dTYFNVfpsMQAHS04-ojPQ9g8K3vRB8RzjT3V5obqnO5WgLmigRe3am9oSmEeRic62Dhz3wyaUFz_Z8k"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-4 left-4 font-headline text-2xl font-black text-on-surface group-hover:text-white transition-colors">Q</div>
+</div>
+<div class="aspect-[2/3] bg-surface-container-high relative overflow-hidden group">
+<img alt="Minimalist ink" class="absolute inset-0 w-full h-full object-cover grayscale opacity-40 group-hover:grayscale-0 transition-all duration-500" data-alt="Dark moody ink wash abstract" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB0_3cBsyJF2sPpuIusqzvSaIUokcZr1AgE2JAeSbdVJgGwAokyGwZKg9bVEI-X_au-9OQGzgoKMJ2a5aFpiqqnaJPqQg0ySpSlMdTMv5fy8b65i-krFuAntX5fEH48QZlOe8a7G3Eyat1lEGha3Vdf6ErWRaX2NKyrk8hKJALYwC2Nki5izVrojK1syuqDwoESmTIdESBil8fbmBusfhy9ruVzgIOd1ObcKdiEkyvmlXrlIQ_epgma4Ml210pSKdZzizAaeXzun8"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-4 left-4 font-headline text-2xl font-black text-on-surface group-hover:text-white transition-colors">J</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2]/95 dark:bg-stone-900/95 backdrop-blur-sm shadow-[0_-10px_40px_rgba(0,0,0,0.05)] border-none">
+<div class="flex flex-col items-center justify-center bg-[#ac1d1e] text-white p-3 shadow-[4px_4px_0px_#5f5e5e] active:translate-y-1 transition-transform">
+<span class="material-symbols-outlined">style</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] dark:hover:text-[#b52424] transition-colors active:translate-y-1 transition-transform">
+<span class="material-symbols-outlined">swords</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] dark:hover:text-[#b52424] transition-colors active:translate-y-1 transition-transform">
+<span class="material-symbols-outlined">ink_eraser_spark</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] dark:hover:text-[#b52424] transition-colors active:translate-y-1 transition-transform">
+<span class="material-symbols-outlined">person_pin</span>
+</div>
+</nav>
+</body></html>

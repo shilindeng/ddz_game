@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>墨迹 WUXIA - The Manuscript</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,900;1,900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-fixed-variant": "#92030f",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#b52424",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-dim": "#dcdad3",
+                        "inverse-surface": "#31312c",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-tertiary-container": "#f6f5f5",
+                        "on-primary-fixed": "#410003",
+                        "inverse-on-surface": "#f3f0e9",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "on-secondary-fixed-variant": "#474747",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fcf9f2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-primary-container": "#fff3f1",
+                        "on-surface": "#1c1c18",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f2",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container-high": "#ebe8e1",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-container": "#f1eee7",
+                        "secondary-fixed": "#e4e2e1",
+                        "outline": "#936e69",
+                        "secondary-container": "#e4e2e1",
+                        "primary-container": "#cf3833",
+                        "on-surface-variant": "#5e3f3b",
+                        "on-secondary": "#ffffff",
+                        "primary": "#ac1d1e",
+                        "inverse-primary": "#ffb4ac",
+                        "surface-container-low": "#f6f3ec",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#707070",
+                        "surface": "#fcf9f2",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "on-background": "#1c1c18",
+                        "secondary": "#5f5e5e",
+                        "on-secondary-container": "#656464",
+                        "surface-variant": "#e5e2db",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#e8bcb6",
+                        "surface-container-highest": "#e5e2db",
+                        "tertiary": "#575858"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Newsreader"],
+                        "label": ["Newsreader"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.08);
+        }
+        .xuan-paper {
+            background-image: 
+                radial-gradient(circle at 2px 2px, rgba(147, 110, 105, 0.05) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .vertical-text {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-white min-h-screen overflow-x-hidden xuan-paper">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-gradient-to-b from-[#fcf9f2] to-[#f1eee7] dark:from-stone-900 dark:to-stone-950">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-80 transition-opacity">menu</span>
+<h1 class="font-headline font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] dark:text-[#b52424] rotate-[-2deg]">
+                墨迹 WUXIA
+            </h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#b52424] cursor-pointer hover:opacity-80 transition-opacity">history_edu</span>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Hero Section: The Soul of the Blade -->
+<section class="mb-20 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+<div class="md:col-span-7 lg:col-span-8">
+<span class="font-label italic text-primary uppercase tracking-widest text-sm mb-4 block">Master Artisan Collection</span>
+<h2 class="font-headline font-black text-6xl lg:text-8xl leading-none mb-6 text-on-surface">
+                    THE <br/> <span class="text-primary italic">MARTIAL</span> <br/> MANUSCRIPT
+                </h2>
+<p class="font-body text-xl md:text-2xl text-secondary max-w-xl leading-relaxed italic">
+                    Where ink meets intent. A collection of physical artifacts designed for the wandering warrior.
+                </p>
+<div class="mt-12 flex flex-wrap gap-6 items-center">
+<button class="bg-primary text-white px-10 py-4 font-headline text-lg uppercase tracking-wider hover:opacity-90 active:scale-95 transition-all">
+                        ACQUIRE DECK
+                    </button>
+<button class="font-body text-lg italic text-on-surface border-b border-primary/30 hover:border-primary transition-all">
+                        View The Scroll
+                    </button>
+</div>
+</div>
+<!-- Signature Card Display -->
+<div class="md:col-span-5 lg:col-span-4 relative group">
+<div class="absolute -inset-4 bg-surface-container-high/50 -rotate-3 z-0"></div>
+<!-- Card Container (2:3 Aspect Ratio) -->
+<div class="relative aspect-[2/3] w-full bg-surface-container-lowest border border-outline-variant/20 overflow-hidden ink-bleed z-10 flex flex-col items-center justify-center p-8">
+<!-- Traditional Border Pattern (Implicit) -->
+<div class="absolute inset-4 border border-outline-variant/10"></div>
+<!-- The Back of the Card Design -->
+<div class="relative w-full h-full flex items-center justify-center overflow-hidden">
+<!-- Bamboo Silhouettes -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 right-0 w-32 h-64 bg-secondary/20 rotate-12 blur-sm"></div>
+<div class="absolute bottom-0 left-0 w-24 h-48 bg-secondary/20 -rotate-45 blur-md"></div>
+</div>
+<!-- Central Taiji Symbol -->
+<div class="relative w-48 h-48 flex items-center justify-center">
+<!-- Swirling Ink Base -->
+<div class="absolute inset-0 border-[12px] border-t-on-surface border-r-transparent border-b-primary border-l-transparent rounded-full opacity-90 animate-[spin_10s_linear_infinite]"></div>
+<!-- Dynamic Brushstrokes -->
+<div class="absolute w-full h-full">
+<svg class="w-full h-full fill-none stroke-on-surface stroke-2 opacity-80" viewbox="0 0 100 100">
+<path d="M 50 10 C 70 10 90 30 90 50 C 90 70 70 90 50 90 C 30 90 10 70 10 50 C 10 30 30 10 50 10 Z" stroke-dasharray="1 15" stroke-linecap="round"></path>
+</svg>
+</div>
+<!-- Inner Dots (Cinnabar & Ink) -->
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-6 h-6 bg-primary rounded-full shadow-[0_0_15px_rgba(172,29,30,0.4)]"></div>
+<div class="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-6 h-6 bg-on-surface rounded-full shadow-[0_0_15px_rgba(28,28,24,0.4)]"></div>
+</div>
+<!-- Corner Seals -->
+<div class="absolute top-0 left-0 p-4">
+<div class="w-8 h-8 bg-primary text-white flex items-center justify-center font-headline text-xs">武</div>
+</div>
+<div class="absolute bottom-0 right-0 p-4">
+<div class="w-8 h-8 bg-primary text-white flex items-center justify-center font-headline text-xs rotate-180">武</div>
+</div>
+</div>
+<img class="hidden" data-alt="Traditional Chinese ink wash playing card back with Taiji symbol" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHbSWlDfOcL_82yIWrirEpODNdO1Q4g34xVLaTitCGAMLnzO51AoXCUdJdMFI9NNawwVi6maXx6CaTPyxWjLcCYDA-xlZQJhV6hgMCLb7riW6IxYNP9I4GdkiU3QEQuZuXp62eQgs26N8LlZXu7zzdJxcegiLMpsogcuvtAal7lnlJkGxCzmn_HR0Y1qt8walGyudabtAqwCITeAtuQC0bdj4ogNB3507BwPF5NZ9mkQ5sYgp7izd9S1So3kbKAb-rbrSKbXgSoHo"/>
+</div>
+<!-- Floating Metadata -->
+<div class="absolute -right-4 top-1/2 -translate-y-1/2 vertical-text font-label text-xs uppercase tracking-[0.5em] text-secondary opacity-50">
+                    Artisan Grade Manuscript • Series 01
+                </div>
+</div>
+</section>
+<!-- Product Details Grid (Asymmetric Bento) -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-20">
+<!-- Feature Card 1 -->
+<div class="md:col-span-8 bg-surface-container-low p-10 flex flex-col justify-between">
+<div>
+<h3 class="font-headline text-3xl italic mb-4">THE TEXTURE OF HISTORY</h3>
+<p class="font-body text-xl text-secondary max-w-lg leading-relaxed">
+                        Each card is printed on 310gsm black-core linen paper, finished with a bespoke "Xuan Finish" that mimics the drag of a brush on rice paper.
+                    </p>
+</div>
+<div class="mt-12 flex justify-between items-end">
+<span class="font-headline text-6xl text-outline-variant/30">01</span>
+<div class="flex gap-4">
+<div class="w-12 h-12 border border-outline-variant rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">ink_highlighter</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feature Card 2 -->
+<div class="md:col-span-4 bg-surface-container p-10 flex flex-col">
+<div class="w-16 h-16 bg-primary mb-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-white">flare</span>
+</div>
+<h3 class="font-headline text-2xl italic mb-4">CINNABAR ACCENTS</h3>
+<p class="font-body text-lg text-secondary leading-snug italic">
+                    Metallic cold-foil red ink used for critical seals and heart suits, shimmering like fresh blood in the moonlight.
+                </p>
+</div>
+<!-- Feature Card 3 -->
+<div class="md:col-span-4 bg-on-surface p-10 text-surface flex flex-col justify-center">
+<span class="font-label uppercase text-primary tracking-[0.3em] mb-4 text-xs">Technical Specs</span>
+<ul class="font-body text-lg space-y-4">
+<li class="flex justify-between border-b border-surface/10 pb-2">
+<span>Dimensions</span>
+<span class="italic text-surface/60">63 x 88 mm</span>
+</li>
+<li class="flex justify-between border-b border-surface/10 pb-2">
+<span>Card Count</span>
+<span class="italic text-surface/60">54 Manuscripts</span>
+</li>
+<li class="flex justify-between border-b border-surface/10 pb-2">
+<span>Edge Treatment</span>
+<span class="italic text-surface/60">Gilded Charcoal</span>
+</li>
+</ul>
+</div>
+<!-- Feature Card 4 -->
+<div class="md:col-span-8 relative group overflow-hidden bg-surface-container-high p-0 flex items-center justify-center h-80">
+<div class="absolute inset-0 bg-gradient-to-r from-surface-container-high to-transparent z-10 p-10 flex flex-col justify-center">
+<h3 class="font-headline text-4xl mb-4 italic">THE SCHOLAR'S <br/>JOURNAL</h3>
+<p class="font-body text-lg text-secondary max-w-xs">Complete with a collectors guide to the 12 legendary swords depicted within.</p>
+</div>
+<div class="absolute right-0 w-1/2 h-full">
+<div class="w-full h-full opacity-20 bg-cover bg-center" data-alt="Traditional Chinese brush painting close-up texture" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCX7w6O9W4fyy90yMcSYesgu9fjdp_hATxSqICln0aNS6buWapa-5FE9Jq-3J5wekPYp1jk-0ZpE3IActmbukJtcT87AehImE124xjQ8GRKwBdAU0HYcUkao2qO2MaEfpLE82DRBcZ_4G63DG6oNvlRLBkoC2mRzTVwro7l72Ud650f0ylNtbAZN4nHb0SrO1neFJ_o4ez0PXGRrFu9Q8Ym4uVrYdPYiwy-L0enHmUfS3dokZtGhF-xWZLnk644SfzEKU1BPbUKf5M')"></div>
+</div>
+</div>
+</section>
+<!-- Final Call to Action -->
+<section class="py-20 text-center border-t border-outline-variant/10">
+<h2 class="font-headline text-5xl md:text-7xl mb-8">CARVE YOUR <span class="text-primary italic">LEGACY</span></h2>
+<p class="font-body text-2xl text-secondary mb-12 italic max-w-2xl mx-auto">The path of the warrior is long, but every journey begins with a single strike.</p>
+<div class="flex flex-col md:flex-row justify-center gap-8 items-center">
+<div class="flex flex-col items-center">
+<span class="font-headline text-2xl mb-2">$42.00</span>
+<span class="font-label text-xs uppercase text-secondary">First Edition Release</span>
+</div>
+<button class="bg-primary text-white px-16 py-6 font-headline text-xl uppercase tracking-widest hover:opacity-90 active:scale-95 transition-all shadow-xl">
+                    ORDER NOW
+                </button>
+</div>
+</section>
+</main>
+<!-- Navigation Shell - Bottom -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2]/95 dark:bg-stone-900/95 backdrop-blur-sm shadow-[0_-10px_40px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col items-center justify-center bg-[#ac1d1e] text-white p-3 shadow-[4px_4px_0px_#5f5e5e] active:translate-y-1 transition-transform cursor-pointer">
+<span class="material-symbols-outlined">style</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">swords</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">ink_pen</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#575858] dark:text-stone-400 p-3 hover:text-[#ac1d1e] transition-colors cursor-pointer">
+<span class="material-symbols-outlined">person_pin</span>
+</div>
+</nav>
+</body></html>

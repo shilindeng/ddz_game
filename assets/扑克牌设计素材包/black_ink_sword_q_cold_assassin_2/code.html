@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#fff3f1",
+              "background": "#fcf9f2",
+              "tertiary-container": "#707070",
+              "primary-fixed": "#ffdad6",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-error": "#ffffff",
+              "tertiary-fixed": "#e3e2e2",
+              "secondary-fixed-dim": "#c8c6c5",
+              "secondary": "#5f5e5e",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-container-highest": "#e5e2db",
+              "surface-bright": "#fcf9f2",
+              "surface-tint": "#b52424",
+              "on-primary-fixed": "#410003",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#31312c",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-container": "#f6f5f5",
+              "on-tertiary-fixed": "#1b1c1c",
+              "error-container": "#ffdad6",
+              "primary": "#ac1d1e",
+              "surface-container-high": "#ebe8e1",
+              "surface-container": "#f1eee7",
+              "tertiary": "#575858",
+              "on-surface-variant": "#5e3f3b",
+              "surface-variant": "#e5e2db",
+              "surface": "#fcf9f2",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "secondary-container": "#e4e2e1",
+              "on-tertiary-fixed-variant": "#464747",
+              "on-primary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#e4e2e1",
+              "error": "#ba1a1a",
+              "outline-variant": "#e8bcb6",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-surface": "#1c1c18",
+              "surface-dim": "#dcdad3",
+              "inverse-primary": "#ffb4ac",
+              "surface-container-low": "#f6f3ec",
+              "on-background": "#1c1c18",
+              "primary-container": "#cf3833",
+              "on-secondary-container": "#656464",
+              "inverse-on-surface": "#f3f0e9",
+              "on-secondary-fixed-variant": "#474747"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .ink-bleed-shadow {
+        box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.08);
+      }
+      .xuan-paper {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3ExternalIcon%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        background-blend-mode: overlay;
+      }
+      .vertical-text {
+        writing-mode: vertical-rl;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Anchor -->
+<header class="bg-[#fcf9f2] dark:bg-stone-900 flex justify-between items-center px-6 py-4 w-full fixed top-0 z-[100]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="menu">menu</span>
+<h1 class="font-['Epilogue'] uppercase tracking-widest font-black text-[#ac1d1e] dark:text-[#ef4444] text-xl italic transform -rotate-2">SHADOW CLAN</h1>
+</div>
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="colorize">colorize</span>
+</header>
+<main class="min-h-screen pt-24 pb-32 px-6 flex flex-col items-center max-w-md mx-auto relative overflow-hidden">
+<!-- Bamboo Leaf Background Shadows (Decorative) -->
+<div class="absolute top-20 -left-10 opacity-5 pointer-events-none transform -rotate-12">
+<span class="material-symbols-outlined text-9xl" data-icon="eco">eco</span>
+</div>
+<div class="absolute bottom-40 -right-10 opacity-5 pointer-events-none transform rotate-45 scale-150">
+<span class="material-symbols-outlined text-9xl" data-icon="eco">eco</span>
+</div>
+<!-- The Manuscript Card Container -->
+<div class="relative w-full aspect-[2/3] bg-surface-container-low p-1 xuan-paper ink-bleed-shadow border border-outline-variant/20 mb-12 group">
+<!-- Corner Accents (Standard Playing Card Layout) -->
+<div class="absolute top-4 left-4 flex flex-col items-center">
+<span class="font-headline font-black text-3xl text-on-surface leading-none">Q</span>
+<span class="material-symbols-outlined text-xl text-on-surface mt-1" data-icon="swords" style="font-variation-settings: 'FILL' 1;">swords</span>
+</div>
+<div class="absolute bottom-4 right-4 flex flex-col items-center rotate-180">
+<span class="font-headline font-black text-3xl text-on-surface leading-none">Q</span>
+<span class="material-symbols-outlined text-xl text-on-surface mt-1" data-icon="swords" style="font-variation-settings: 'FILL' 1;">swords</span>
+</div>
+<!-- Card Portrait Section -->
+<div class="w-full h-full p-8 flex flex-col justify-center items-center">
+<div class="w-full h-full relative overflow-hidden bg-surface-dim/30">
+<img class="w-full h-full object-cover grayscale contrast-125 mix-blend-multiply opacity-90 transition-transform duration-700 group-hover:scale-105" data-alt="Monochrome ink painting female assassin with bamboo hat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgm3o1mVxCZ6eRyj2JbSg_D_xO2OM78_wCTQ6pproX5tftaV2URvR_UjrgtGCRqZCu4qWZNX00m0TBOAb6-i3eNi74yYbIdejXXESk_EPxddNVjDTl0YvhdSYIGE7hNfNSv3BzkkBDep3b9I2TXNIaKi0_gR_g7yaoQjzd-tUQaxDZy6RmhdL494Em_lnrZz0i8AFbxP0wOJBpkhN54NsK7f4k_a4ZiI5YQb_skjlTF6E73ExXabS9TGjXwc42lBczqrEhbixi3vU"/>
+<!-- Ink Splatter Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-low/80 via-transparent to-transparent"></div>
+<!-- Subtitle Seal (Cinnabar) -->
+<div class="absolute bottom-10 right-10">
+<div class="bg-primary px-3 py-1 flex items-center justify-center transform rotate-3 shadow-lg">
+<span class="font-body italic text-[10px] text-on-primary tracking-widest whitespace-nowrap">COLD ASSASSIN</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Title & Lore Section -->
+<div class="w-full space-y-8 relative">
+<div class="text-center space-y-2">
+<h2 class="font-headline text-2xl font-black tracking-tighter text-on-surface transform -rotate-1">BLACK INK SWORD Q</h2>
+<div class="w-12 h-0.5 bg-primary mx-auto opacity-40"></div>
+</div>
+<div class="flex justify-between items-start gap-6">
+<!-- Lore Column -->
+<div class="flex-1 space-y-4">
+<p class="font-body text-lg italic text-on-surface-variant leading-relaxed opacity-80">
+                        "A shadow in the moonlight, silent as the falling snow. Her blade is cold, but her heart is colder."
+                    </p>
+<div class="grid grid-cols-2 gap-4 pt-4">
+<div class="space-y-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary block">Agility</span>
+<span class="font-headline font-bold text-primary">Rank S+</span>
+</div>
+<div class="space-y-1">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary block">Element</span>
+<span class="font-headline font-bold text-on-surface">Shadow</span>
+</div>
+</div>
+</div>
+<!-- Vertical Calligraphy Aesthetic Label -->
+<div class="vertical-text font-headline font-black text-surface-container-highest/60 text-5xl uppercase tracking-tighter select-none">
+                    SILENCE
+                </div>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-4 pt-6">
+<button class="bg-primary text-on-primary py-5 px-8 font-body font-bold text-xl tracking-widest hover:bg-primary-container transition-all active:scale-95 duration-150 relative overflow-hidden group">
+<span class="relative z-10">COLLECT MANUSCRIPT</span>
+<div class="absolute inset-0 bg-on-primary-fixed/10 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</button>
+<button class="bg-transparent text-primary py-2 px-8 font-body italic text-sm tracking-widest flex items-center justify-center gap-2 hover:opacity-70 transition-opacity">
+<span class="w-1.5 h-1.5 bg-primary transform rotate-45"></span>
+                    VIEW LORE
+                </button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Anchor -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-8 pb-4 bg-[#fcf9f2] dark:bg-stone-900 shadow-[0_-10px_30px_rgba(0,0,0,0.04)] h-20">
+<!-- Recenter - Inactive -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 hover:scale-110 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="Recenter">recenter</span>
+</div>
+<!-- Military_tech - Active (Mapping to the primary Sword action) -->
+<div class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] scale-125">
+<span class="material-symbols-outlined text-2xl" data-icon="Military_tech" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+</div>
+<!-- History_edu - Inactive -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 hover:scale-110 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="History_edu">history_edu</span>
+</div>
+<!-- Account_balance_wallet - Inactive -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 hover:scale-110 transition-all">
+<span class="material-symbols-outlined text-2xl" data-icon="Account_balance_wallet">account_balance_wallet</span>
+</div>
+</nav>
+<!-- Separation Gradient as per JSON -->
+<div class="fixed top-[68px] left-0 w-full bg-gradient-to-b from-stone-200/50 to-transparent h-4 z-[90] pointer-events-none"></div>
+</body></html>

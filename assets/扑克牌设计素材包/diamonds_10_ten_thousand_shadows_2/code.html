@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,700;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed": "#ffdad6",
+              "outline": "#936e69",
+              "on-tertiary-fixed-variant": "#464747",
+              "background": "#fcf9f2",
+              "surface-container": "#f1eee7",
+              "secondary-container": "#e4e2e1",
+              "surface": "#fcf9f2",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-container": "#707070",
+              "on-tertiary-container": "#f6f5f5",
+              "on-surface": "#1c1c18",
+              "primary": "#ac1d1e",
+              "inverse-on-surface": "#f3f0e9",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-error-container": "#93000a",
+              "surface-container-low": "#f6f3ec",
+              "on-secondary-fixed": "#1b1c1c",
+              "inverse-primary": "#ffb4ac",
+              "tertiary": "#575858",
+              "surface-tint": "#b52424",
+              "secondary-fixed-dim": "#c8c6c5",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "surface-bright": "#fcf9f2",
+              "secondary": "#5f5e5e",
+              "primary-fixed-dim": "#ffb4ac",
+              "inverse-surface": "#31312c",
+              "secondary-fixed": "#e4e2e1",
+              "on-background": "#1c1c18",
+              "outline-variant": "#e8bcb6",
+              "on-secondary-container": "#656464",
+              "on-primary-fixed-variant": "#92030f",
+              "tertiary-fixed": "#e3e2e2",
+              "primary-container": "#cf3833",
+              "surface-dim": "#dcdad3",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#410003",
+              "surface-container-highest": "#e5e2db",
+              "surface-container-high": "#ebe8e1",
+              "on-primary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-container": "#fff3f1",
+              "on-surface-variant": "#5e3f3b",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed {
+    filter: blur(1.5px);
+    opacity: 0.8
+    }
+.xuan-paper {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCKGQn4dqD684z1h2FXFDacyAepXapqq1tQ3_YpmjWMcd7F05tlTF11frJMhzk73mLLWG-srNJazsVmBOBVCzhlOZBGDD8uVIldePin57Mlh6W3lqGB92CfEOBcmhHIYIz3IIAN1FsMNFRHVobijQiM0Yx7PtMdFY5MDDol-7eu4fdgFu0IRNmBl8oAx2kgIi-3NSvWTFzcAUF1ht1fA_36x4Mj8-UwoXNczpPFrM7sXIbxp1LfW2SrVBAsqhU9zhZp4Ox5McipNUs)
+    }
+.sunburst-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    position: relative
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-surface selection:bg-primary-fixed min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#fcf9f2] dark:bg-stone-900">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="menu">menu</span>
+<h1 class="font-['Epilogue'] font-black tracking-tighter uppercase text-2xl text-[#ac1d1e] dark:text-[#ef4444] rotate-[-2deg]">WUXIA ARCHIVE</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]" data-icon="history_edu">history_edu</span>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-stone-200/50 to-transparent h-4 translate-y-full"></div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-0 flex justify-center items-center min-h-screen xuan-paper">
+<!-- The Manuscript Playing Card -->
+<div class="relative w-full max-w-[420px] aspect-[5/7] bg-surface-container-lowest border border-outline-variant/10 shadow-[0_20px_50px_rgba(0,0,0,0.1)] p-8 overflow-hidden group">
+<!-- Corner UI: Top Left -->
+<div class="absolute top-6 left-6 flex flex-col items-center">
+<span class="font-headline font-black text-4xl text-primary leading-none">10</span>
+<span class="material-symbols-outlined text-primary text-xl" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span>
+</div>
+<!-- Corner UI: Bottom Right (Inverted) -->
+<div class="absolute bottom-6 right-6 flex flex-col items-center rotate-180">
+<span class="font-headline font-black text-4xl text-primary leading-none">10</span>
+<span class="material-symbols-outlined text-primary text-xl" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span>
+</div>
+<!-- Central Artwork: Ten Thousand Shadows -->
+<div class="h-full w-full flex flex-col justify-center items-center space-y-8">
+<!-- The Sunburst Totem -->
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Ten Darts in a Sunburst -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="relative w-full h-full">
+<!-- Circular arrangement using CSS transforms -->
+<div class="absolute inset-0 flex items-center justify-center rotate-[0deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[36deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[72deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[108deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[144deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[180deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[216deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[252deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[288deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+<div class="absolute inset-0 flex items-center justify-center rotate-[324deg] -translate-y-20"><span class="material-symbols-outlined text-primary text-5xl opacity-90 ink-bleed" data-icon="flare" style="font-variation-settings: 'FILL' 1;">flare</span></div>
+</div>
+</div>
+<!-- Ink Splatter Overlays -->
+<div class="absolute top-0 left-0 w-full h-full pointer-events-none overflow-visible">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 opacity-20 bg-primary blur-[40px] rounded-full"></div>
+<!-- Simulated Ink Splashes -->
+<div class="absolute top-10 right-4 w-4 h-4 bg-primary rounded-full opacity-60 blur-[1px]"></div>
+<div class="absolute bottom-20 left-10 w-2 h-2 bg-primary rounded-full opacity-40 blur-[2px]"></div>
+<div class="absolute top-1/3 left-1/4 w-3 h-3 bg-primary rounded-full opacity-50 blur-[1px] rotate-45"></div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="text-center px-4 max-w-xs relative">
+<h2 class="font-headline font-black text-3xl text-on-surface tracking-tight mb-2">Ten Thousand Shadows</h2>
+<p class="font-body italic text-secondary text-lg leading-relaxed">
+                        A rain of steel that blocks the sun. Perfection in every strike.
+                    </p>
+<!-- Decorative Stroke -->
+<div class="mt-6 flex justify-center">
+<div class="w-16 h-1 bg-primary/20 rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Card Bottom Action -->
+<div class="absolute bottom-12 left-0 w-full flex justify-center">
+<button class="bg-primary text-on-primary font-headline font-bold py-3 px-8 text-sm hover:scale-105 transition-transform active:scale-95 flex items-center gap-2 shadow-xl shadow-primary/20">
+<span class="material-symbols-outlined text-sm" data-icon="flare">flare</span>
+                    Collect Manuscript
+                </button>
+</div>
+<!-- Texture Overlay -->
+<div class="absolute inset-0 pointer-events-none mix-blend-multiply opacity-30 xuan-paper"></div>
+</div>
+</main>
+<!-- NavigationDrawer (Contextual Selection) -->
+<aside class="fixed inset-y-0 left-0 z-[60] flex flex-col py-12 bg-[#fcf9f2] dark:bg-stone-950 h-full w-80 shadow-[40px_0_60px_rgba(0,0,0,0.05)] transform -translate-x-full transition-transform duration-300 lg:translate-x-0 hidden lg:flex">
+<div class="px-8 mb-12">
+<h3 class="font-['Epilogue'] font-bold text-[#ac1d1e] text-xs tracking-widest uppercase mb-2 opacity-50">MANUSCRIPT VAULT</h3>
+<h2 class="font-['Newsreader'] text-2xl font-light tracking-wide text-[#ac1d1e]">THE FOUR TREASURES</h2>
+</div>
+<nav class="space-y-4 flex-1">
+<a class="flex items-center gap-4 py-3 hover:bg-[#f1eee7] dark:hover:bg-stone-800 transition-all text-[#5f5e5e] dark:text-stone-400 pl-8" href="#">
+<span class="material-symbols-outlined" data-icon="swords">swords</span>
+<span class="font-['Newsreader'] text-lg font-light">The Ink Sword</span>
+</a>
+<a class="flex items-center gap-4 py-3 hover:bg-[#f1eee7] dark:hover:bg-stone-800 transition-all text-[#5f5e5e] dark:text-stone-400 pl-8" href="#">
+<span class="material-symbols-outlined" data-icon="local_florist">local_florist</span>
+<span class="font-['Newsreader'] text-lg font-light">Cinnabar Lotus</span>
+</a>
+<a class="flex items-center gap-4 py-3 hover:bg-[#f1eee7] dark:hover:bg-stone-800 transition-all text-[#5f5e5e] dark:text-stone-400 pl-8" href="#">
+<span class="material-symbols-outlined" data-icon="nature">nature</span>
+<span class="font-['Newsreader'] text-lg font-light">Bamboo Staff</span>
+</a>
+<a class="flex items-center gap-4 py-3 bg-[#f1eee7] text-[#ac1d1e] font-bold border-l-4 border-[#ac1d1e] pl-4 transition-all translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+<span class="font-['Newsreader'] text-lg">Red Dart</span>
+</a>
+<a class="flex items-center gap-4 py-3 hover:bg-[#f1eee7] dark:hover:bg-stone-800 transition-all text-[#5f5e5e] dark:text-stone-400 pl-8" href="#">
+<span class="material-symbols-outlined" data-icon="flare">flare</span>
+<span class="font-['Newsreader'] text-lg font-light">The Great Void</span>
+</a>
+</nav>
+<!-- Signature Seal -->
+<div class="px-8 pt-12">
+<div class="w-12 h-12 bg-primary flex items-center justify-center text-on-primary font-headline font-black text-2xl rotate-3">十</div>
+</div>
+</aside>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-20 pb-safe px-10 bg-[#fcf9f2]/90 dark:bg-stone-900/90 backdrop-blur-sm border-t border-[#936e69]/20 shadow-[0_-10px_30px_rgba(0,0,0,0.04)] md:hidden">
+<button class="flex flex-col items-center gap-1 text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="colorize">colorize</span>
+<span class="font-['Newsreader'] italic text-xs">Technique</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#ac1d1e] dark:text-[#ef4444] scale-125 active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="style" style="font-variation-settings: 'FILL' 1;">style</span>
+<span class="font-['Newsreader'] italic text-xs">Deck</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="Pentagon">pentagon</span>
+<span class="font-['Newsreader'] italic text-xs">Spirit</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="font-['Newsreader'] italic text-xs">Library</span>
+</button>
+</nav>
+</body></html>

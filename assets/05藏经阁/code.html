@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;1,400;1,700&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-fixed": "#ffdad6",
+                        "inverse-primary": "#ffb4ac",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "on-primary-container": "#fff3f1",
+                        "surface-bright": "#fcf9f2",
+                        "secondary-container": "#e4e2e1",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "on-primary-fixed-variant": "#92030f",
+                        "primary-container": "#cf3833",
+                        "on-error-container": "#93000a",
+                        "background": "#fcf9f2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-fixed-variant": "#474747",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e3e2e2",
+                        "tertiary": "#575858",
+                        "surface": "#fcf9f2",
+                        "on-tertiary-container": "#f6f5f5",
+                        "primary": "#ac1d1e",
+                        "on-primary-fixed": "#410003",
+                        "on-background": "#1c1c18",
+                        "secondary": "#5f5e5e",
+                        "on-secondary-container": "#656464",
+                        "on-surface-variant": "#5e3f3b",
+                        "surface-dim": "#dcdad3",
+                        "surface-container-highest": "#e5e2db",
+                        "outline": "#936e69",
+                        "on-secondary": "#ffffff",
+                        "on-surface": "#1c1c18",
+                        "inverse-surface": "#31312c",
+                        "surface-container": "#f1eee7",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#707070",
+                        "surface-tint": "#b52424",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f3f0e9",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e5e2db",
+                        "outline-variant": "#e8bcb6",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "surface-container-low": "#f6f3ec",
+                        "surface-container-high": "#ebe8e1",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "secondary-fixed": "#e4e2e1"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Newsreader"],
+                        "label": ["Newsreader"]
+                    },
+                    borderRadius: { "DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.06);
+        }
+        .xuan-paper {
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(172, 29, 30, 0.02) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(95, 94, 94, 0.03) 0px, transparent 50%);
+            background-attachment: fixed;
+        }
+        .bamboo-shadow {
+            mask-image: linear-gradient(to bottom, black, transparent);
+            opacity: 0.1;
+            pointer-events: none;
+        }
+        .writing-vertical {
+            writing-mode: vertical-rl;
+        }
+    
+        .wuxia-stamp {
+            background: #ac1d1e;
+            color: #ffffff;
+            border-radius: 2px 4px 1px 5px;
+            box-shadow: 1px 1px 0px rgba(0,0,0,0.2), inset 1px 1px 2px rgba(255,255,255,0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        .wuxia-stamp:hover {
+            box-shadow: 0 0 15px rgba(172, 29, 30, 0.4);
+            filter: brightness(1.1);
+            transform: scale(1.02);
+        }
+        .wuxia-stamp::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.2'/%3E%3C/svg%3E");
+            pointer-events: none;
+            mix-blend-mode: multiply;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body xuan-paper min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 z-50 flex justify-between items-center w-full px-6 py-4 bg-[#fcf9f2] dark:bg-stone-900 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] bg-gradient-to-b from-[#fcf9f2] to-[#f1eee7]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#b52424]">menu_book</span>
+<h1 class="text-xl font-headline font-bold italic-leaning text-[#ac1d1e] dark:text-[#b52424]">藏经阁</h1>
+</div>
+<div class="px-4 py-1.5 border border-outline-variant/30 bg-surface-container-lowest/50 backdrop-blur-sm">
+<span class="font-body text-sm tracking-widest text-secondary">银两: 12,500</span>
+</div>
+</header>
+<!-- Background Elements -->
+<div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+<div class="absolute top-10 right-[-5%] w-64 h-full bamboo-shadow">
+<svg class="text-on-surface" fill="currentColor" viewbox="0 0 200 600">
+<path d="M50,0 Q60,100 50,200 T50,400 T50,600 M120,50 Q130,150 120,250 T120,450 T120,650" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<path d="M50,100 L20,80 M50,100 L80,90 M50,300 L20,280 M50,300 L80,290" stroke="currentColor" stroke-width="1"></path>
+</svg>
+</div>
+<div class="absolute bottom-20 left-[-2%] w-48 h-64 bamboo-shadow rotate-12">
+<svg class="text-on-surface" fill="currentColor" viewbox="0 0 200 200">
+<path d="M100,200 Q110,100 100,0" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<circle cx="100" cy="50" r="2"></circle>
+</svg>
+</div>
+</div>
+<main class="relative z-10 pt-24 px-6 max-w-5xl mx-auto space-y-16">
+<!-- Section 1: Legendary Manuals -->
+<section>
+<div class="flex items-baseline gap-4 mb-8">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h2 class="font-headline text-3xl font-bold tracking-tighter italic">神功秘籍</h2>
+<span class="font-body text-xs text-secondary opacity-60 tracking-[0.2em] uppercase">Legendary Manuals</span>
+</div>
+<div class="flex gap-8 overflow-x-auto pb-8 snap-x no-scrollbar">
+<!-- Manual Item 1 -->
+<div class="flex-none w-72 snap-center group">
+<div class="relative bg-surface-container-high p-8 aspect-[3/4] flex flex-col items-center justify-between ink-bleed border-r-4 border-surface-dim">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<div class="writing-vertical font-headline text-4xl font-bold text-on-surface-variant/80 py-4 border-x border-outline-variant/20 px-2 group-hover:text-primary transition-colors">
+                            九阴真经
+                        </div>
+<div class="text-center space-y-4">
+<p class="font-body text-secondary text-lg">500 银两</p>
+<button class="w-full bg-primary text-on-primary px-8 py-3 font-headline text-lg tracking-widest hover:brightness-110 active:scale-95 transition-all">
+                                研习
+                            </button>
+</div>
+</div>
+</div>
+<!-- Manual Item 2 -->
+<div class="flex-none w-72 snap-center group">
+<div class="relative bg-surface-container-high p-8 aspect-[3/4] flex flex-col items-center justify-between ink-bleed border-r-4 border-surface-dim">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<div class="writing-vertical font-headline text-4xl font-bold text-on-surface-variant/80 py-4 border-x border-outline-variant/20 px-2 group-hover:text-primary transition-colors">
+                            降龙十八掌
+                        </div>
+<div class="text-center space-y-4">
+<p class="font-body text-secondary text-lg">850 银两</p>
+<button class="w-full bg-primary text-on-primary px-8 py-3 font-headline text-lg tracking-widest hover:brightness-110 active:scale-95 transition-all">
+                                研习
+                            </button>
+</div>
+</div>
+</div>
+<!-- Manual Item Placeholder (Decorative) -->
+<div class="flex-none w-72 snap-center opacity-30">
+<div class="relative bg-surface-container border border-dashed border-outline-variant p-8 aspect-[3/4] flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-4xl mb-4">lock</span>
+<p class="font-body text-sm">虚位以待</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Rare Cards -->
+<section>
+<div class="flex items-baseline gap-4 mb-8">
+<div class="w-1.5 h-6 bg-primary"></div>
+<h2 class="font-headline text-3xl font-bold tracking-tighter italic">珍稀卡牌</h2>
+<span class="font-body text-xs text-secondary opacity-60 tracking-[0.2em] uppercase">Rare Talismans</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-lowest border border-outline-variant/10 p-2 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[1/2] relative overflow-hidden bg-surface-dim">
+<img alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Traditional Chinese landscape with sword silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6F1aDndte6tJbt4YK1eyn-_9Ni5RTPltdg-P0wcsDmuWEJ4C9r_wgcgFzvblpdCcforjUV4PkgqYUUgP0YVptD6mzShGG3bfvbgGVFGun-VMN923kD8R9o1ffMOnvWXPU6jfBgaVZ7B_loqbkxGmHG-0fkMvN_g15jDeLHlINdzRKEthMVeoH1NYbtB2gQXg5js7dzAqMrnBpEkrkSm7hBsOuPFNSCHpfSVIe3elHl9za4mHSC_4I0tWMlKEVdYMvPeC7HjQWVT0"/>
+<div class="absolute top-2 left-2 writing-vertical font-headline font-bold text-primary text-xl bg-surface-bright/80 backdrop-blur-sm p-1">
+                            残剑影
+                        </div>
+<div class="absolute bottom-2 right-2 text-xs font-label text-on-surface opacity-40">SPADE J</div>
+</div>
+<div class="mt-4 p-2 text-center space-y-3">
+<div class="text-sm font-body text-secondary">1,200 银两</div>
+<button class="wuxia-stamp w-full py-2 font-headline font-bold text-lg tracking-[0.3em] flex items-center justify-center">
+                            选购
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-container-lowest border border-outline-variant/10 p-2 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[1/2] relative overflow-hidden bg-[#f8e7e7]">
+<img alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Floral ink painting with red accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqmcLgBVznvRq44S6058ONPOqZ-Rv6BxvrFzLWHlvhhZAlX7MGKgAiPCr02tfmCSpIdELesF_Z8lFUUQ2mpqfyNaFZNtKHu9asVmnwkx4MHzo11gUs46SYwk_JBHsKqoQKvV3TfuDfHwigGfPPV2JQ5g9g928XrwvZ_mQeDwDW8ZltubqqfKBeKhWJWBmTbGbHwVY7lvCNDKqCjZcC9uh4SRbHXrQ6mL3NtWx3s_3yOl1sbY5dt0I09qrieFtCr90FnPGM8f2bkBY"/>
+<div class="absolute top-2 left-2 writing-vertical font-headline font-bold text-primary text-xl bg-surface-bright/80 backdrop-blur-sm p-1">
+                            红莲姬
+                        </div>
+<div class="absolute bottom-2 right-2 text-xs font-label text-on-surface opacity-40">HEART Q</div>
+</div>
+<div class="mt-4 p-2 text-center space-y-3">
+<div class="text-sm font-body text-secondary">2,400 银两</div>
+<button class="wuxia-stamp w-full py-2 font-headline font-bold text-lg tracking-[0.3em] flex items-center justify-center">
+                            选购
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-lowest border border-outline-variant/10 p-2 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[1/2] relative overflow-hidden bg-stone-200">
+<img alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Ancient pine tree ink wash painting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQlQv7kjkLBoHptnqtmniFyUq-1oSGzyVYVBe4Ggc-lB63JgeL3dwQ1Gnp4NbB5giz74FyoG7URGL_dJihe__IHDYVqus-3MHCUGoZ7xHXj2NDAeRl3tgvLgcKzIJmU_4SdDedUkyOO1Vdh9mBaq1HQkdhYLWAOnTXT3HQbrt_-rAfOE-obqPNwj1VqSv7bg98ejrRcdU-9bSeeG_anYS0RZIg_QdbAY0Z0Ng-oceIWwevzoBsZqEvoq1Dbdk8osk7zkRDnB_ppNA"/>
+<div class="absolute top-2 left-2 writing-vertical font-headline font-bold text-primary text-xl bg-surface-bright/80 backdrop-blur-sm p-1">
+                            墨松骨
+                        </div>
+</div>
+<div class="mt-4 p-2 text-center space-y-3">
+<div class="text-sm font-body text-secondary">900 银两</div>
+<button class="wuxia-stamp w-full py-2 font-headline font-bold text-lg tracking-[0.3em] flex items-center justify-center">
+                            选购
+                        </button>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="group relative bg-surface-container-lowest border border-outline-variant/10 p-2 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[1/2] relative overflow-hidden bg-slate-100">
+<img alt="" class="w-full h-full object-cover mix-blend-multiply opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Snowy mountain river ink painting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmzeKN-kHi3aT-EqzRPQm6ZNJqrj1QPNOqU4PbIQhUyJy6KIothxPAIIy_FE7AhmA00oy-ASD16-6AgrvfSu-d0kGawHVKpDiP-II0fqf4IJIqYtATZsQP43C9Pyv1GLbbIcmEE3SGqNl4fVzT3KGgnV7IELzDWz73gENQrwpQlPciqxcb0cQ8XEOfuWBjuH55kd3JJJJ12pwULWffvVlLxWNpHfa1qfUMKWAcy4uYDMzKjm28n8cv5R9z1rS8Z5Ft6hERXyLKh2M"/>
+<div class="absolute top-2 left-2 writing-vertical font-headline font-bold text-primary text-xl bg-surface-bright/80 backdrop-blur-sm p-1">
+                            寒江雪
+                        </div>
+</div>
+<div class="mt-4 p-2 text-center space-y-3">
+<div class="text-sm font-body text-secondary">3,200 银两</div>
+<button class="wuxia-stamp w-full py-2 font-headline font-bold text-lg tracking-[0.3em] flex items-center justify-center">
+                            选购
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2] dark:bg-stone-900 z-50 shadow-[0_-10px_30px_-5px_rgba(0,0,0,0.03)] border-t-0 bg-stone-100/10">
+<!-- Item 1 -->
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">temple_buddhist</span>
+<span class="text-[10px] font-label tracking-widest">道场</span>
+</a>
+<!-- Item 2 -->
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">swords</span>
+<span class="text-[10px] font-label tracking-widest">武学</span>
+</a>
+<!-- Item 3: Active -->
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#b52424] relative after:content-[''] after:absolute after:top-0 after:w-2 after:h-2 after:bg-[#ac1d1e] after:rounded-full scale-110 duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="text-[10px] font-label tracking-widest">藏经</span>
+</a>
+<!-- Item 4 -->
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">storefront</span>
+<span class="text-[10px] font-label tracking-widest">客栈</span>
+</a>
+<!-- Item 5 -->
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-60 hover:opacity-100 transition-opacity" href="#">
+<span class="material-symbols-outlined mb-1">self_improvement</span>
+<span class="text-[10px] font-label tracking-widest">静修</span>
+</a>
+</nav>
+<!-- Subtle Mist Overlay -->
+<div class="fixed inset-0 pointer-events-none z-20 opacity-20 bg-gradient-to-tr from-transparent via-surface-container-low to-transparent mix-blend-overlay"></div>
+</body></html>

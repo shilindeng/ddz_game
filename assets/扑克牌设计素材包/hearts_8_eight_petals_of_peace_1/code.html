@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1b1c1c",
+              "secondary-fixed": "#e4e2e1",
+              "on-error": "#ffffff",
+              "on-primary-fixed": "#410003",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "tertiary-container": "#707070",
+              "secondary-container": "#e4e2e1",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f3f0e9",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "primary-container": "#cf3833",
+              "surface-container-high": "#ebe8e1",
+              "on-background": "#1c1c18",
+              "surface-dim": "#dcdad3",
+              "surface-container-low": "#f6f3ec",
+              "secondary": "#5f5e5e",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-container": "#656464",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#5e3f3b",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-variant": "#e5e2db",
+              "on-tertiary": "#ffffff",
+              "background": "#fcf9f2",
+              "surface-container-highest": "#e5e2db",
+              "tertiary-fixed": "#e3e2e2",
+              "on-primary-container": "#fff3f1",
+              "surface-tint": "#b52424",
+              "inverse-primary": "#ffb4ac",
+              "outline-variant": "#e8bcb6",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-container": "#f6f5f5",
+              "on-surface": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "inverse-surface": "#31312c",
+              "tertiary": "#575858",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "surface": "#fcf9f2"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            filter: blur(40px);
+            background: rgba(28, 28, 24, 0.04);
+        }
+        .xuan-paper {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .vertical-text {
+            writing-mode: vertical-rl;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#fcf9f2] dark:bg-stone-900 border-none">
+<div class="flex items-center gap-4">
+<button class="text-[#5f5e5e] dark:text-stone-400 hover:text-[#ac1d1e] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-black text-[#ac1d1e] dark:text-[#ef4444] tracking-tighter font-epilogue">墨香武林</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#5f5e5e] dark:text-stone-400 hover:text-[#ac1d1e] transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</button>
+</div>
+</header>
+<div class="fixed top-16 w-full z-40 bg-gradient-to-b from-stone-200/50 to-transparent h-4"></div>
+<!-- Main Canvas -->
+<main class="flex-grow pt-24 pb-32 px-6 flex flex-col items-center justify-center max-w-4xl mx-auto w-full">
+<!-- Playing Card Container -->
+<div class="relative w-full aspect-[2/3] max-w-md bg-surface-container-lowest xuan-paper shadow-2xl overflow-hidden ring-1 ring-outline/10 flex flex-col p-8">
+<!-- Card Corner Identity -->
+<div class="absolute top-8 left-8 flex flex-col items-center">
+<span class="text-5xl font-headline font-black text-primary leading-none tracking-tighter">8</span>
+<span class="material-symbols-outlined text-primary text-3xl mt-1" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<!-- Calligraphic Flourish (Visual Accent) -->
+<div class="absolute top-6 right-8 vertical-text text-secondary/20 font-headline text-4xl font-black italic select-none">
+                PEACE
+            </div>
+<!-- Central Mandala: Eight Petals of Peace -->
+<div class="flex-grow flex items-center justify-center relative">
+<!-- Atmospheric Ink Wash Background -->
+<div class="absolute w-64 h-64 rounded-full bg-gradient-to-tr from-surface-variant/40 to-transparent blur-3xl"></div>
+<!-- Circular Lotus Arrangement -->
+<div class="relative w-72 h-72 flex items-center justify-center">
+<!-- Rotating arrangement simulated via absolute positions -->
+<div class="absolute transform -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[45deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[90deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[135deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[180deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[225deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[270deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute transform rotate-[315deg] -translate-y-24">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<!-- Center Seal -->
+<div class="w-16 h-16 border-2 border-primary/20 flex items-center justify-center rotate-45">
+<div class="rotate-[-45deg] text-primary font-headline font-bold text-lg">和</div>
+</div>
+</div>
+</div>
+<!-- Bottom Content -->
+<div class="mt-auto pt-8 flex flex-col items-center text-center">
+<h2 class="font-headline text-3xl font-black text-on-surface tracking-widest border-b border-primary/10 pb-2 mb-2">EIGHT PETALS OF PEACE</h2>
+<p class="font-body italic text-secondary text-lg mb-8">A blooming garden of tranquility</p>
+<!-- Primary Action: Signature Button -->
+<button class="bg-primary text-on-primary px-10 py-4 font-headline font-bold tracking-[0.2em] transition-all hover:scale-105 active:scale-95 flex items-center gap-3">
+                    COLLECT MANUSCRIPT
+                    <span class="material-symbols-outlined text-sm" data-icon="auto_stories">auto_stories</span>
+</button>
+</div>
+<!-- Inverted Identity for Card Layout -->
+<div class="absolute bottom-8 right-8 flex flex-col items-center rotate-180 opacity-20">
+<span class="text-4xl font-headline font-black text-primary leading-none tracking-tighter">8</span>
+<span class="material-symbols-outlined text-primary text-2xl mt-1" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+</div>
+<!-- Decorative Text Overlay (Editorial Style) -->
+<div class="mt-12 text-center max-w-sm">
+<p class="text-on-surface-variant/60 font-body text-sm leading-relaxed">
+                As the ink settles on the parchment, the eightfold path reveals itself through the bloom of the red lotus. 
+                Silence is the canvas, movement is the stroke.
+            </p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<div class="fixed bottom-16 w-full z-40 bg-gradient-to-t from-stone-200/50 to-transparent h-4"></div>
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2] dark:bg-stone-900 border-none">
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] scale-110" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+<span class="font-newsreader italic text-xs">卷轴</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="Cyclone">cyclone</span>
+<span class="font-newsreader italic text-xs">绝学</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-newsreader italic text-xs">集市</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="castle">castle</span>
+<span class="font-newsreader italic text-xs">隐世</span>
+</a>
+</nav>
+</body></html>

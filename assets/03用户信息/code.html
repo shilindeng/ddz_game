@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-Hans"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,700;1,400&amp;family=Noto+Serif+SC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-container": "#f6f5f5",
+                        "on-primary-fixed": "#410003",
+                        "inverse-on-surface": "#f3f0e9",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "on-secondary-fixed-variant": "#474747",
+                        "on-primary-fixed-variant": "#92030f",
+                        "on-error": "#ffffff",
+                        "surface-tint": "#b52424",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "surface-dim": "#dcdad3",
+                        "inverse-surface": "#31312c",
+                        "tertiary-fixed": "#e3e2e2",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f2",
+                        "primary-fixed": "#ffdad6",
+                        "surface-container-high": "#ebe8e1",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "surface-container": "#f1eee7",
+                        "secondary-fixed": "#e4e2e1",
+                        "outline": "#936e69",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#fcf9f2",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-primary-container": "#fff3f1",
+                        "on-surface": "#1c1c18",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#707070",
+                        "surface": "#fcf9f2",
+                        "primary-fixed-dim": "#ffb4ac",
+                        "on-background": "#1c1c18",
+                        "secondary": "#5f5e5e",
+                        "on-secondary-container": "#656464",
+                        "secondary-container": "#e4e2e1",
+                        "primary-container": "#cf3833",
+                        "on-surface-variant": "#5e3f3b",
+                        "on-secondary": "#ffffff",
+                        "primary": "#ac1d1e",
+                        "inverse-primary": "#ffb4ac",
+                        "surface-container-low": "#f6f3ec",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#575858",
+                        "surface-variant": "#e5e2db",
+                        "error": "#ba1a1a",
+                        "outline-variant": "#e8bcb6",
+                        "surface-container-highest": "#e5e2db"
+                    },
+                    fontFamily: {
+                        "headline": ["Epilogue"],
+                        "body": ["Noto Serif SC", "serif"],
+                        "label": ["Noto Serif SC", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            filter: drop-shadow(0 0 15px rgba(28, 28, 24, 0.04));
+        }
+        .xuan-paper {
+            background-color: #fcf9f2;
+        }
+        .fog-overlay {
+            background: linear-gradient(to bottom, transparent, rgba(252, 249, 242, 0.4), rgba(252, 249, 242, 0.8));
+        }
+
+        /* Animations */
+        @keyframes breathing {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        @keyframes seal-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(172, 29, 30, 0); transform: rotate(3deg) scale(1); }
+            50% { box-shadow: 0 0 15px 5px rgba(172, 29, 30, 0.4); transform: rotate(3deg) scale(1.05); }
+        }
+        @keyframes drift {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.4; }
+            90% { opacity: 0.4; }
+            100% { transform: translate(-100vw, 100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        .animate-breathing { animation: breathing 4s ease-in-out infinite; }
+        .animate-seal-pulse { animation: seal-pulse 2.5s ease-in-out infinite; }
+        
+        .leaf-particle {
+            position: fixed;
+            pointer-events: none;
+            background: #2c3e2d;
+            border-radius: 100% 0% 100% 0%;
+            opacity: 0;
+            filter: blur(0.5px);
+            z-index: 5;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body overflow-x-hidden xuan-paper">
+<!-- Background Layers -->
+<div class="fixed inset-0 z-0 overflow-hidden pointer-events-none">
+<div class="absolute inset-0 bg-surface">
+<img alt="Misty mountain peaks" class="w-full h-full object-cover opacity-30 mix-blend-multiply grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhuQ-HZ5rFmkQq--1L5tejpzWoOw_8eIarPH25xALf2Xgabe7BbGeAqS_MWvLKrythWFZHKBZPQgo7_LTmLOeyXaax70O7pi72RjgTNy-RvFFfyl2ssT2S8AqSUZkgKoZ0mETLsKMXJiUHxVqrcHPXInXJnpdIgWwL5r2TfC31h8_Remd7XzMamyRO_xpCK2HfnX1pZm-43_MUUL0EcUxJRdB6xXze9ZQetpzF6SziCvrzmQr0IcybrrjnwhOPUNEddYFkAHiW2b0"/>
+</div>
+<div class="absolute bottom-0 right-0 w-80 h-[40rem] opacity-20 transform translate-x-12 translate-y-12">
+<img alt="Silhouetted bamboo" class="w-full h-full object-contain grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpidtGFHyKtpBdl4LQYYgpS2WHL7ryEOc59twEGLZA3EKNMVL9Fi1-GvHCwnBAB5L7YBU9AkVbfnhtr6zfHCO6xpvxCyt3BPW8TkLSQfFJ8fe55Jhv_pzqvhZWvZYmVB7Esp9ubP0_fdICyzr2GirCsKSQj8-_HqvpHWcLVeZXb9lvL7bOb6_beAwdtybJ4uWxMJfRohcAxXAVxIstANMHbRg4njdaytyeDqE706di-3FO1bgOkMfh27DK0e3k6qdbA9OPFqx28-M"/>
+</div>
+<div class="absolute inset-0 fog-overlay"></div>
+<!-- Falling Leaves Animation -->
+<div class="leaf-particle w-2.5 h-6 left-[85%] top-[10%]" style="animation: drift 15s linear infinite;"></div>
+<div class="leaf-particle w-3 h-7 left-[65%] top-[15%]" style="animation: drift 18s linear infinite 2.5s;"></div>
+<div class="leaf-particle w-2 h-5 left-[90%] top-[45%]" style="animation: drift 12s linear infinite 5.5s;"></div>
+<div class="leaf-particle w-1.5 h-4 left-[45%] top-[-5%]" style="animation: drift 20s linear infinite 8.5s;"></div>
+<div class="leaf-particle w-2.5 h-6 left-[70%] top-[30%]" style="animation: drift 16s linear infinite 1s;"></div>
+</div>
+<!-- TopAppBar -->
+<header class="bg-[#fcf9f2]/60 backdrop-blur-md flex justify-between items-center w-full px-6 py-4 fixed top-0 z-40 border-b border-outline-variant/20">
+<button class="text-[#ac1d1e] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline font-black text-2xl text-[#ac1d1e] tracking-[0.2em]">大侠卷宗</h1>
+<div class="w-6"></div>
+</header>
+<main class="relative pt-24 pb-32 px-6 min-h-screen z-10">
+<!-- Portrait & Hero Section -->
+<section class="flex flex-col items-center mb-12">
+<div class="relative animate-breathing">
+<!-- Circular Ink Portrait -->
+<div class="w-48 h-48 rounded-full border-4 border-on-surface p-1 relative overflow-hidden ink-bleed" style="border-image: radial-gradient(circle, #1c1c18 60%, transparent 100%) 1;">
+<img alt="浪子剑" class="w-full h-full object-cover grayscale contrast-125 opacity-90 rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7e0n5R1FF13diL88a7TpM_a4u9w_xgs94hGYAeWRDfKCvhuxG4Oz9-0S6DMt5nyACXCHqkwxy8zRAfrg3wLnYazaKSzEpP8x-0Fz1IoJQi0ijC94mzkYTgg-HiW_v5OnwQ5KV8G8wh2DLHkhIk6mMY5WzqtclM7yUWESXHQiUtj7vxzCz6eiRhvyzZoCnj1ulIXSic9Je9nT9Ez8vH6n1GHo7QHq9sa0j6NOIfbiaZnWSzRv4Yld2P7NKZxqG8596j8H1vMsAt5Y"/>
+</div>
+<!-- Cinnabar Seal -->
+<div class="absolute -bottom-2 -right-2 bg-primary w-14 h-14 flex items-center justify-center shadow-lg transform rotate-3 animate-seal-pulse">
+<span class="text-on-primary font-headline text-2xl font-black">宗师</span>
+</div>
+</div>
+<div class="mt-8 text-center">
+<h2 class="font-headline text-4xl font-black tracking-tighter text-on-surface mb-1">浪子剑</h2>
+<p class="font-body italic text-secondary text-lg">墨道宗师</p>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="grid grid-cols-2 gap-0 mb-16 border-y border-outline-variant/30 relative">
+<div class="flex flex-col items-center py-8 border-r border-outline-variant/30">
+<span class="font-label text-xs uppercase tracking-widest text-secondary mb-2">胜率</span>
+<span class="font-headline text-3xl font-bold text-on-surface">陆拾捌%</span>
+<span class="font-label text-sm text-outline mt-1 italic">68%</span>
+</div>
+<div class="flex flex-col items-center py-8">
+<span class="font-label text-xs uppercase tracking-widest text-secondary mb-2">场次</span>
+<span class="font-headline text-3xl font-bold text-on-surface">壹零贰肆</span>
+<span class="font-label text-sm text-outline mt-1 italic">1024</span>
+</div>
+</section>
+<!-- Attributes Section -->
+<section class="mb-16">
+<div class="flex items-end justify-between mb-6">
+<h3 class="font-headline text-xl font-black uppercase italic border-l-4 border-primary pl-4">武学造诣</h3>
+<span class="font-body text-xs italic text-outline">等级 肆拾贰</span>
+</div>
+<div class="space-y-4">
+<div class="bg-surface-container-low/80 backdrop-blur-sm p-6 flex justify-between items-center transform -rotate-1 border border-outline-variant/10">
+<div>
+<h4 class="font-headline font-bold text-on-surface">凌波微步</h4>
+<p class="text-sm text-secondary font-body italic">迷雾中如影随形，步法变幻莫测。</p>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="air">air</span>
+</div>
+<div class="bg-surface-container/80 backdrop-blur-sm p-6 flex justify-between items-center transform rotate-1 ml-4 border border-outline-variant/10">
+<div>
+<h4 class="font-headline font-bold text-on-surface">铁砂掌</h4>
+<p class="text-sm text-secondary font-body italic">力透纸背，碎石断金。</p>
+</div>
+<span class="material-symbols-outlined text-primary" data-icon="back_hand">back_hand</span>
+</div>
+</div>
+</section>
+<!-- Avatars Section -->
+<section class="mb-8">
+<h3 class="font-headline text-xl font-black uppercase mb-6 px-2">可解锁头像</h3>
+<div class="flex overflow-x-auto pb-6 gap-6 scrollbar-hide snap-x px-2">
+<!-- Avatar 1 -->
+<div class="flex-shrink-0 snap-center">
+<div class="w-24 h-24 bg-surface-container-highest/50 p-1 grayscale hover:grayscale-0 transition-all cursor-pointer border border-outline-variant/20">
+<img alt="静修僧" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCea_MSvJuHhjJ2RC8j5fCVlPFjkhdxM4MiqUAx-yy7xqxQ6FoMj2-rqZR7pVxuSSg4A6tPQKty6QpMtvcsvV4V3gx8UUyNv7C3gHCdsdZf0bZWzQouaJRT6CzKOGFHxyu25xYuh7KkOa72ON7a7HQ7RND-iCu0WHfa4dO6Vyz1nJ6gtusHo7IAchVU-6c1gFixLUU0nIMznaz4CrVDkCXYc0t2TUlZhe6o8J30liPGrpS8dCGd6neFdxP1_2c2qB7UDOOgv518ahU"/>
+</div>
+<p class="text-center text-xs mt-2 uppercase text-outline font-body tracking-wide">静修僧</p>
+</div>
+<!-- Avatar 2 -->
+<div class="flex-shrink-0 snap-center">
+<div class="w-24 h-24 bg-surface-container-highest/50 p-1 grayscale hover:grayscale-0 transition-all cursor-pointer border border-outline-variant/20">
+<img alt="暗夜刺客" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzlNTEaJNVblk6NMqJad7qFjUoqGsb1zMEbm8eD5DGSbT6cU4VzjWzCoU1g9PZcvKAn30xR4Vqwbpfc5NZ7cbE9rrwLq91yxs3mUThEWiUbKjTnNiIMGtf09a5hrnK7qEQBSCtIM93C504rzyT05fc38G2kTbwmfvE5zpWYj5PVUVt8ZISniS7cJ1O7eURkwhV6zTX0oMdnzsKmkHxd-x57-v_rcQJQjhENblJC2JCmt7tVR297ekKrwYEvqDVv5FxdqsdqOFdYbw"/>
+</div>
+<p class="text-center text-xs mt-2 uppercase text-outline font-body tracking-wide">暗夜刺客</p>
+</div>
+<!-- Avatar 3 -->
+<div class="flex-shrink-0 snap-center">
+<div class="w-24 h-24 bg-surface-container-highest/50 p-1 grayscale hover:grayscale-0 transition-all cursor-pointer border border-outline-variant/20">
+<img alt="醉仙" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoVRVR249JWdXchn1VkA1Iz3Ff3asBoFdJo99oMxVng3vVxJCWC7tRr1wrZmTYoYh0kpmm2UxpGBOtOyAXZCqn8ALcOmXHq0O392fwFwKinq0uaxfwDOc3eU7r84PDIJzu4PwPAfK_t0-LcuL5kziyTNMNh7rgpnWfNmr2PXdEhiMu1IF9zR9G4OVELWOWegu6DEytB2gFX8rsDwsXl5caIIiA_jp3sFmrf41MK-AIf7v5B9Wr7ZS_8q5Vda8HjBwo6SpG0aq9LXc"/>
+</div>
+<p class="text-center text-xs mt-2 uppercase text-outline font-body tracking-wide">醉仙</p>
+</div>
+<!-- Avatar 4 -->
+<div class="flex-shrink-0 snap-center opacity-40">
+<div class="w-24 h-24 bg-surface-container-highest/50 p-1 relative flex items-center justify-center border border-outline-variant/20">
+<span class="material-symbols-outlined text-on-surface" data-icon="lock">lock</span>
+</div>
+<p class="text-center text-xs mt-2 uppercase text-outline font-body tracking-wide">???</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2]/90 backdrop-blur-lg z-50 border-t border-outline-variant/20">
+<a class="flex flex-col items-center justify-center text-secondary hover:text-[#ac1d1e] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">castle</span>
+<span class="font-label text-[11px] font-medium">道场</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-[#ac1d1e] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">sports_martial_arts</span>
+<span class="font-label text-[11px] font-medium">武学</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-[#ac1d1e] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">book_2</span>
+<span class="font-label text-[11px] font-medium">藏经</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary hover:text-[#ac1d1e] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">storefront</span>
+<span class="font-label text-[11px] font-medium">客栈</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] border-t-2 border-[#ac1d1e] pt-1" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label text-[11px] font-medium">静修</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;0,900;1,900&amp;family=Newsreader:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#575858",
+              "surface-container-highest": "#e5e2db",
+              "outline-variant": "#e8bcb6",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "tertiary-container": "#707070",
+              "surface": "#fcf9f2",
+              "surface-container-low": "#f6f3ec",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4ac",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "secondary-fixed-dim": "#c8c6c5",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "surface-container": "#f1eee7",
+              "primary-fixed": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "surface-container-high": "#ebe8e1",
+              "on-surface": "#1c1c18",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#fff3f1",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-tertiary-container": "#f6f5f5",
+              "surface-dim": "#dcdad3",
+              "tertiary-fixed": "#e3e2e2",
+              "inverse-surface": "#31312c",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            box-shadow: 0 30px 60px -15px rgba(28, 28, 24, 0.04);
+        }
+        .writing-vertical {
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+        }
+        .paper-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-20 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444] cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-150" data-icon="menu">menu</span>
+</div>
+<h1 class="font-['Epilogue'] font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] dark:text-[#ef4444] rotate-[-2deg]">WUXIA MANUSCRIPT</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444] cursor-pointer hover:opacity-80 transition-opacity active:scale-95 duration-150" data-icon="history_edu">history_edu</span>
+</div>
+<!-- style_separation_logic -->
+<div class="absolute bottom-[-16px] left-0 w-full bg-gradient-to-b from-[#f1eee7] to-transparent h-4 pointer-events-none"></div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-12 max-w-7xl mx-auto relative">
+<!-- Background Decor -->
+<div class="fixed inset-0 pointer-events-none paper-texture"></div>
+<!-- Hero Section: The Wandering Flutist Card -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mt-8">
+<!-- Left Metadata (Vertical Scholar Style) -->
+<div class="hidden lg:flex lg:col-span-1 flex-col items-center gap-12 pt-12">
+<div class="writing-vertical text-secondary font-label text-sm tracking-widest uppercase opacity-60">
+                    Sect of the Vermillion Lotus
+                </div>
+<div class="w-px h-24 bg-outline opacity-20"></div>
+<div class="bg-primary text-on-primary p-3 flex flex-col items-center justify-center">
+<span class="font-headline font-black text-2xl">J</span>
+</div>
+</div>
+<!-- Main Card Canvas -->
+<div class="lg:col-span-7 relative group">
+<div class="bg-surface-container-lowest p-4 relative overflow-hidden ink-bleed border border-outline-variant/10">
+<!-- Card Artwork Container -->
+<div class="aspect-[3/4] relative bg-surface-container overflow-hidden">
+<img alt="Wandering martial artist in flowing white robes playing flute" class="w-full h-full object-cover grayscale brightness-110 contrast-125 mix-blend-multiply opacity-90" data-alt="Wandering martial artist in red and white ink wash painting style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0SsPZbOnOM6Lz9-2JyhzG4DF0AOXKSx5azxdDgPBd-YSwNgdht-PKhddslKkumNapWtBvz44e6-EkAaeykbDU7EFfJmp-Vk2djzTYp1lOmS5zxEKC5lV1VsZjZ54dfJV1zKe8auxEXDG1GlDP28chIvEemUXAwXhbtmMz8ybYk5FOvk7uTrvBtr1nJp6IichP77zq3Gmk8MZd4Rl60bMNZZKxzNmHPicreZZoHV9Sq8NGDFnykI7BPYCuiJOf_buFAFRiSQOv_ew"/>
+<!-- Artistic Overlays -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface/40 to-transparent"></div>
+<div class="absolute top-8 left-8">
+<h2 class="font-headline font-black text-6xl text-primary leading-none rotate-[-3deg]">风流侠客</h2>
+<p class="font-label italic text-xl text-secondary mt-2">Wandering Flutist</p>
+</div>
+<!-- Ink Splatter Decal (Simulated with Gradient) -->
+<div class="absolute bottom-[-10%] right-[-10%] w-64 h-64 rounded-full bg-primary/10 blur-3xl"></div>
+</div>
+<!-- Card Footer Details -->
+<div class="mt-8 mb-4 px-4 flex justify-between items-end">
+<div class="max-w-xs">
+<span class="text-primary font-headline font-bold text-xs uppercase tracking-widest block mb-1">Legend</span>
+<p class="font-label italic text-2xl text-on-surface-variant leading-tight">"A single melody to calm the wildest storm."</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="filter_vintage" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+<span class="font-headline font-black text-primary text-4xl mt-1">J</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Interaction Panel -->
+<div class="lg:col-span-4 flex flex-col gap-12 lg:pl-8">
+<!-- Action Block -->
+<div class="space-y-6">
+<div class="border-l-4 border-primary pl-6 py-2">
+<h3 class="font-headline font-bold text-3xl uppercase tracking-tight">Chu Lian Sect</h3>
+<p class="font-body text-secondary text-lg italic">Heart of the Cinnabar Ink</p>
+</div>
+<p class="font-body text-on-surface-variant leading-relaxed text-lg">
+                        The wandering flutist carries no blade, for his breath is the sharpest edge. Between the notes of the *Xiao*, legends are written and empires fall in silence.
+                    </p>
+<div class="pt-4 flex flex-col gap-4">
+<button class="w-full bg-primary text-on-primary py-6 px-8 flex items-center justify-between group active:scale-[0.98] transition-all">
+<span class="font-headline font-black text-xl uppercase tracking-widest italic">Collect Manuscript</span>
+<span class="material-symbols-outlined text-3xl group-hover:translate-x-2 transition-transform" data-icon="auto_stories">auto_stories</span>
+</button>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-6 flex flex-col items-center justify-center gap-2 border-b-2 border-transparent hover:border-primary transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors" data-icon="brush">brush</span>
+<span class="font-label text-xs uppercase tracking-widest">Ink Style</span>
+</div>
+<div class="bg-surface-container p-6 flex flex-col items-center justify-center gap-2 border-b-2 border-transparent hover:border-primary transition-colors cursor-pointer group">
+<span class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors" data-icon="share">share</span>
+<span class="font-label text-xs uppercase tracking-widest">Seal Lore</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats/Scroll Details -->
+<div class="bg-surface-container-low p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-2 opacity-5">
+<span class="material-symbols-outlined text-9xl" data-icon="playing_cards">playing_cards</span>
+</div>
+<h4 class="font-headline font-bold text-sm uppercase text-primary mb-6 tracking-widest">Technique Matrix</h4>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-label text-on-surface-variant">Melodic Control</span>
+<div class="flex gap-1">
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-outline opacity-30"></div>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label text-on-surface-variant">Spirit Evasion</span>
+<div class="flex gap-1">
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-outline opacity-30"></div>
+<div class="w-8 h-1 bg-outline opacity-30"></div>
+</div>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-label text-on-surface-variant">Cinnabar Bloom</span>
+<div class="flex gap-1">
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+<div class="w-8 h-1 bg-primary"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- NavigationDrawer (Simulated closed for main canvas focus) -->
+<!-- Not rendered per instructions to prioritize the content canvas unless specifically top-level -->
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 h-24 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<!-- separation logic -->
+<div class="absolute top-[-24px] left-0 w-full bg-gradient-to-t from-[#f1eee7] to-transparent h-6 pointer-events-none"></div>
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] font-bold translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="playing_cards">playing_cards</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Deck</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="groups">groups</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Clans</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="auto_stories">auto_stories</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Manuscript</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] transition-colors" href="#">
+<span class="material-symbols-outlined text-2xl" data-icon="menu_book">menu_book</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Lore</span>
+</a>
+</nav>
+<!-- Decorative Corner Stamp (The Signature Seal) -->
+<div class="fixed bottom-28 right-8 z-40 hidden md:block">
+<div class="w-16 h-16 bg-primary flex items-center justify-center ink-bleed active:scale-90 transition-transform cursor-pointer">
+<span class="font-headline font-black text-on-primary text-3xl leading-none">朱</span>
+</div>
+</div>
+</body></html>

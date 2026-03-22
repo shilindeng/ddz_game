@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Black Ink Sword J - Hero's Ledger</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-high": "#ebe8e1",
+              "outline-variant": "#e8bcb6",
+              "on-secondary": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary-fixed": "#e3e2e2",
+              "inverse-primary": "#ffb4ac",
+              "surface-container-highest": "#e5e2db",
+              "secondary-container": "#e4e2e1",
+              "on-tertiary-fixed": "#1b1c1c",
+              "tertiary": "#575858",
+              "primary": "#ac1d1e",
+              "on-secondary-fixed-variant": "#474747",
+              "secondary-fixed-dim": "#c8c6c5",
+              "tertiary-container": "#707070",
+              "on-primary-fixed-variant": "#92030f",
+              "background": "#fcf9f2",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "on-primary-fixed": "#410003",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-secondary-container": "#656464",
+              "surface-bright": "#fcf9f2",
+              "surface": "#fcf9f2",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-primary": "#ffffff",
+              "surface-container-low": "#f6f3ec",
+              "surface-container": "#f1eee7",
+              "surface-tint": "#b52424",
+              "on-tertiary-container": "#f6f5f5",
+              "inverse-on-surface": "#f3f0e9",
+              "on-surface-variant": "#5e3f3b",
+              "surface-dim": "#dcdad3",
+              "primary-container": "#cf3833",
+              "error-container": "#ffdad6",
+              "on-surface": "#1c1c18",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-variant": "#e5e2db",
+              "on-error-container": "#93000a",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#e4e2e1",
+              "primary-fixed": "#ffdad6",
+              "on-error": "#ffffff",
+              "secondary": "#5f5e5e",
+              "on-background": "#1c1c18",
+              "on-primary-container": "#fff3f1",
+              "inverse-surface": "#31312c"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .xuan-paper {
+        background-color: #fcf9f2;
+        background-image: radial-gradient(#dcdad3 0.5px, transparent 0.5px);
+        background-size: 4px 4px;
+        position: relative;
+      }
+      .ink-bleed {
+        filter: blur(40px);
+        opacity: 0.08;
+      }
+      .cinnabar-seal {
+        box-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-dim min-h-screen flex items-center justify-center p-6 overflow-hidden">
+<!-- The Standalone Playing Card -->
+<div class="relative w-full max-w-[420px] aspect-[2/3] bg-surface-container-lowest shadow-[20px_20px_60px_-15px_rgba(28,28,24,0.15)] overflow-hidden">
+<!-- Xuan Paper Texture Overlay -->
+<div class="absolute inset-0 xuan-paper opacity-60 pointer-events-none"></div>
+<!-- Card Content Container -->
+<div class="relative h-full w-full p-8 flex flex-col justify-between border-[12px] border-surface-container">
+<!-- Top Corner Value -->
+<div class="flex flex-col items-center self-start">
+<span class="font-headline font-black text-6xl leading-none text-on-surface -rotate-3">J</span>
+<span class="material-symbols-outlined text-4xl mt-1 text-on-surface" data-icon="crossed_swords">swords</span>
+</div>
+<!-- Main Character Illustration Area -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative w-[110%] h-[110%] -rotate-2">
+<img alt="Young swordsman ink wash painting" class="w-full h-full object-cover grayscale contrast-125 mix-blend-multiply opacity-90" data-alt="Traditional Chinese ink wash painting of a young swordsman in motion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLmbea_yL7W7nZhUr2-rzQvkfSCSwiRXUibv3RpdtL7fvFRWiIl6JIxGGxkFVxMCmLpnQ1pioqXf4K2U49RfzUjN2NKI0-s4KSaKVsFA7v5ZrrXosmBaf4CmoRGL5MnXtPO-GoOTzHnI88c71vCihqOsAoEh2KgBQB0Vqu_MkkQgkNOVPg_ePgv73ZG90bOpTZfHeZuESH_RVQg5hMNro7MF8OzPUB7_TWAEXnucfDpPUKF9DHMJyU1c2XIU7iTkd_MaRYFFZe75Q"/>
+<!-- Ink Splatter Overlays (Simulated via Gradients) -->
+<div class="absolute top-1/4 left-1/4 w-32 h-32 bg-on-surface rounded-full ink-bleed"></div>
+<div class="absolute bottom-1/3 right-1/4 w-48 h-48 bg-on-surface rounded-full ink-bleed"></div>
+</div>
+</div>
+<!-- Character Name & Seal Overlay -->
+<div class="relative z-10 flex justify-between items-end w-full">
+<div class="flex flex-col">
+<h1 class="font-headline font-black text-3xl text-on-surface uppercase tracking-tighter mb-1">Young</h1>
+<h2 class="font-headline font-black text-4xl text-on-surface uppercase tracking-widest leading-none">Swordsman</h2>
+<p class="font-body italic text-secondary text-lg mt-2 max-w-[200px]">The ink follows the blade; the soul follows the strike.</p>
+</div>
+<!-- Cinnabar Seal (Signature Component) -->
+<div class="cinnabar-seal bg-primary w-20 h-20 flex items-center justify-center rotate-3 relative border-2 border-primary-container">
+<span class="text-on-primary font-headline font-black text-4xl select-none">剑</span>
+<!-- Decorative corner nicks for authentic seal look -->
+<div class="absolute top-0 left-0 w-2 h-2 bg-surface-container-lowest"></div>
+<div class="absolute bottom-0 right-0 w-3 h-1 bg-surface-container-lowest"></div>
+</div>
+</div>
+<!-- Inverted Bottom Corner Value -->
+<div class="absolute top-8 right-8 flex flex-col items-center rotate-180 opacity-20">
+<span class="font-headline font-black text-6xl leading-none text-on-surface">J</span>
+<span class="material-symbols-outlined text-4xl mt-1 text-on-surface" data-icon="crossed_swords">swords</span>
+</div>
+<!-- Card Subtitle/Identity -->
+<div class="absolute top-1/2 -right-12 -rotate-90 origin-center">
+<span class="font-label text-xs tracking-[0.4em] uppercase text-outline-variant font-bold">Black Ink Sword J • Hero's Ledger</span>
+</div>
+</div>
+<!-- Subtle Brushstroke Border Detail -->
+<div class="absolute inset-0 pointer-events-none border-[1px] border-on-surface/5"></div>
+</div>
+<!-- Decorative Screen Background Elements -->
+<div class="fixed top-[-10%] left-[-5%] w-[40%] h-[40%] bg-on-surface/5 rounded-full blur-[120px] -z-10"></div>
+<div class="fixed bottom-[-10%] right-[-5%] w-[50%] h-[50%] bg-primary/5 rounded-full blur-[150px] -z-10"></div>
+</body></html>

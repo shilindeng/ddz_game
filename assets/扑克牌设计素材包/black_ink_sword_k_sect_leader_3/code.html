@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-secondary-fixed-variant": "#474747",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "on-tertiary-container": "#f6f5f5",
+              "inverse-surface": "#31312c",
+              "tertiary-fixed": "#e3e2e2",
+              "surface-dim": "#dcdad3",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c",
+              "on-primary-fixed-variant": "#92030f",
+              "on-error": "#ffffff",
+              "surface-container": "#f1eee7",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container-high": "#ebe8e1",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "primary-fixed": "#ffdad6",
+              "on-error-container": "#93000a",
+              "on-surface": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-container": "#fff3f1",
+              "on-primary": "#ffffff",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "surface": "#fcf9f2",
+              "tertiary-container": "#707070",
+              "on-tertiary": "#ffffff",
+              "surface-container-low": "#f6f3ec",
+              "primary": "#ac1d1e",
+              "inverse-primary": "#ffb4ac",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "tertiary": "#575858",
+              "surface-container-highest": "#e5e2db",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "outline-variant": "#e8bcb6"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.ink-bleed {
+    box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.12)
+    }
+.xuan-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBvczb6xUVlMlTLdljguYIyw6vQoghlBTrcu9L9AbcmmwmjqgGJ9RG1dVexSpiA2wb20uTL2m9KDY71E4AmPAQd7-q53uNmTWFLOglqg1Jbt2I0Kkf2ZtnLxPhtWAlYStkbodWrS2FcC2AfhSxYpuMsVlhnNk12AiWI395-TNSdMgHjdyU3uGDKGV9zj_nW2GlpKtR_V_UgjhuDD1AyFqyI6-ZU78sgU5qBQnhjKbxs_BPwfBLpkOiJaVgbjdts8212YoAezzLXyww);
+    background-blend-mode: multiply
+    }
+.vertical-text {
+    writing-mode: vertical-rl
+    }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col items-center justify-center p-4">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#fcf9f2] dark:bg-stone-900">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">menu</span>
+<h1 class="font-headline uppercase tracking-widest font-bold text-[#ac1d1e] dark:text-[#ef4444]">WUXIA LEGENDS</h1>
+</div>
+<div class="font-headline font-bold text-[#ac1d1e] dark:text-[#ef4444] tracking-tighter">
+            1,240 COINS
+        </div>
+</header>
+<div class="fixed top-14 w-full h-4 bg-gradient-to-b from-stone-200/50 to-transparent z-40"></div>
+<!-- Main Card Canvas -->
+<main class="flex-1 flex items-center justify-center w-full max-w-4xl py-24">
+<!-- The Living Scroll: Playing Card -->
+<div class="relative w-full max-w-[400px] aspect-[5/7] bg-surface-container-lowest xuan-texture ink-bleed border border-outline-variant/20 p-6 flex flex-col overflow-hidden">
+<!-- Corner Index: Top Left -->
+<div class="absolute top-6 left-6 flex flex-col items-center">
+<span class="font-headline text-5xl font-black text-on-surface leading-none">K</span>
+<span class="material-symbols-outlined text-primary text-3xl mt-1" data-icon="GiSwordsEmblem">swords</span>
+</div>
+<!-- Corner Index: Bottom Right (Inverted) -->
+<div class="absolute bottom-6 right-6 flex flex-col items-center rotate-180">
+<span class="font-headline text-5xl font-black text-on-surface leading-none">K</span>
+<span class="material-symbols-outlined text-primary text-3xl mt-1" data-icon="GiSwordsEmblem">swords</span>
+</div>
+<!-- Center Artwork Container -->
+<div class="relative flex-1 w-full border border-outline/10 flex items-center justify-center overflow-hidden">
+<!-- Abstract Ink Splatter Background Decoration -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-10 right-10 w-32 h-32 bg-on-surface rounded-full blur-3xl transform -rotate-12 scale-150"></div>
+<div class="absolute bottom-20 left-0 w-48 h-12 bg-on-surface blur-2xl transform rotate-45"></div>
+</div>
+<!-- Main Portrait -->
+<div class="relative z-10 w-full h-full p-4 flex flex-col items-center justify-center">
+<img alt="Stern Sect Leader holding massive sword" class="w-full h-full object-cover grayscale contrast-125 mix-blend-multiply opacity-90 shadow-2xl" data-alt="Monochrome portrait of a stern martial arts master holding a giant black iron sword" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbY9PM6h8trKOMsE7k1jM3kKUiUNPzG6TmjDBNLP9dlddEFCtD68kbanC5ENl-SRofxTbR4h0cgXbMFHMyqJ3kv3y0xMdCN_DHmdnOconrDfzSQEPlpKUAEhg7d2B9gefz8sAO7KpBz0mDFKA06xKL508-F2f6j7Rng0vHPP_tN3Qvt1v6RYEigZ9Zfe3trpulqdXCnpeLf_x2waAalbTLKCsmK9RQKpSdwXRFPLXMESmHNktMggazd_q8I-WJsndcQwt6D21zsGA" style="mask-image: linear-gradient(to bottom, black 80%, transparent 100%);"/>
+<!-- Vertical Name Plate -->
+<div class="absolute top-4 right-4 bg-primary px-1 py-4 flex flex-col items-center">
+<span class="vertical-text text-on-primary font-headline text-2xl font-black tracking-widest">剑宗掌门</span>
+</div>
+<!-- Seal / Signature -->
+<div class="absolute bottom-10 left-8 w-12 h-12 bg-primary flex items-center justify-center">
+<span class="text-on-primary font-bold text-xl">宗</span>
+</div>
+</div>
+<!-- Ink Splatter Overlay (Simulated via Gradients) -->
+<div class="absolute -bottom-10 -right-10 w-64 h-64 bg-on-surface rounded-full blur-[80px] opacity-20"></div>
+<div class="absolute top-0 left-1/4 w-1 h-32 bg-gradient-to-b from-on-surface to-transparent opacity-30"></div>
+</div>
+<!-- Card Footer Description -->
+<div class="mt-4 px-2">
+<div class="flex justify-between items-baseline border-b border-outline/20 pb-1 mb-2">
+<h2 class="font-body italic font-semibold text-lg text-on-surface">黑墨之刃</h2>
+<span class="font-headline font-bold text-primary text-sm uppercase tracking-tighter">Legendary Rank</span>
+</div>
+<p class="font-body text-secondary text-sm leading-relaxed text-justify italic">
+                    “其剑如山，不动则已，动则天崩地裂。”
+                    <br/>The Sect Leader's heavy iron sword commands the battlefield with the weight of ancient ink.
+                </p>
+</div>
+</div>
+<!-- Call to Action / Side Decoration -->
+<div class="hidden lg:flex flex-col ml-12 gap-8 items-start max-w-xs">
+<div class="space-y-2">
+<span class="font-headline font-black text-primary text-6xl opacity-10 leading-none">001</span>
+<h3 class="font-headline text-3xl font-bold uppercase">The Sovereign's Strike</h3>
+<p class="text-on-surface-variant font-body leading-relaxed">This card represents the ultimate authority of the Black Ink Sect. Its power is derived from the stillness before the storm.</p>
+</div>
+<button class="bg-primary text-on-primary px-8 py-4 font-body font-bold text-lg hover:scale-95 transition-transform">
+                ENLIGHTEN CARD
+            </button>
+<div class="flex gap-4">
+<div class="w-10 h-10 border border-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="share">share</span>
+</div>
+<div class="w-10 h-10 border border-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="favorite">favorite</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<footer class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pb-safe pt-2 px-4 bg-[#fcf9f2]/90 dark:bg-stone-900/90 backdrop-blur-md">
+<div class="bg-gradient-to-t from-stone-200/30 to-transparent h-8 absolute top-0 left-0 w-full -translate-y-full pointer-events-none"></div>
+<div class="flex flex-col items-center text-[#5f5e5e] p-3 hover:bg-stone-200 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="fort">fort</span>
+<span class="font-['Newsreader'] italic text-xs">Stronghold</span>
+</div>
+<div class="flex flex-col items-center text-[#5f5e5e] p-3 hover:bg-stone-200 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="style">style</span>
+<span class="font-['Newsreader'] italic text-xs">Deck</span>
+</div>
+<div class="flex flex-col items-center bg-[#ac1d1e] text-[#fcf9f2] p-3 transform -rotate-2 scale-110 shadow-lg cursor-pointer">
+<span class="material-symbols-outlined" data-icon="GiSwordsEmblem">swords</span>
+<span class="font-['Newsreader'] italic text-xs">Battle</span>
+</div>
+<div class="flex flex-col items-center text-[#5f5e5e] p-3 hover:bg-stone-200 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-['Newsreader'] italic text-xs">Chronicle</span>
+</div>
+<div class="flex flex-col items-center text-[#5f5e5e] p-3 hover:bg-stone-200 transition-all cursor-pointer">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-['Newsreader'] italic text-xs">Profile</span>
+</div>
+</footer>
+</body></html>

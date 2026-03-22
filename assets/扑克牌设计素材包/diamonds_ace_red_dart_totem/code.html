@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;0,900;1,900&amp;family=Newsreader:ital,wght@0,300;0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary": "#575858",
+              "surface-container-highest": "#e5e2db",
+              "outline-variant": "#e8bcb6",
+              "surface-variant": "#e5e2db",
+              "error": "#ba1a1a",
+              "primary-fixed-dim": "#ffb4ac",
+              "on-background": "#1c1c18",
+              "secondary": "#5f5e5e",
+              "on-secondary-container": "#656464",
+              "tertiary-container": "#707070",
+              "surface": "#fcf9f2",
+              "surface-container-low": "#f6f3ec",
+              "on-tertiary": "#ffffff",
+              "secondary-container": "#e4e2e1",
+              "primary-container": "#cf3833",
+              "on-surface-variant": "#5e3f3b",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb4ac",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "secondary-fixed-dim": "#c8c6c5",
+              "secondary-fixed": "#e4e2e1",
+              "outline": "#936e69",
+              "surface-container": "#f1eee7",
+              "primary-fixed": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "background": "#fcf9f2",
+              "surface-container-high": "#ebe8e1",
+              "on-surface": "#1c1c18",
+              "on-error-container": "#93000a",
+              "on-primary": "#ffffff",
+              "on-primary-container": "#fff3f1",
+              "surface-bright": "#fcf9f2",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-primary-fixed": "#410003",
+              "inverse-on-surface": "#f3f0e9",
+              "on-secondary-fixed-variant": "#474747",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-tertiary-container": "#f6f5f5",
+              "surface-dim": "#dcdad3",
+              "tertiary-fixed": "#e3e2e2",
+              "inverse-surface": "#31312c",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-tint": "#b52424",
+              "on-secondary-fixed": "#1b1c1c"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed-shadow {
+    box-shadow: 0 30px 60px -15px rgba(28, 28, 24, 0.08)
+    }
+.rice-paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDPLWOS9jH4SG8xe5xdWFUAFqaHzkY2h-8OYeH6ZimbclHIHfbku65QbIdwBPhT3bzeSpDzlYBETmhK8Gkibidg_JM9y12SU2WSApRUnAQ5SOu0pAgJv-CZ848if26KgR3bTSZ518uzyI1D1VWBs7XM6Txr9fmiSz-KSRJ8lLp2XjgzfumaaJkDjTTib9NtA8BMHmxEsH8SP7HuZ2Gas1fgkCdK3dQCbK_rruAWJWSUXv1fhjA2SBmTnPSnkX0w8VUylUBauTmhack)
+    }
+.writing-vertical {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-20 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<div class="flex items-center gap-4">
+<button class="text-[#5f5e5e] dark:text-[#a1a1aa] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2">
+<h1 class="font-['Epilogue'] font-black uppercase tracking-tighter italic text-2xl text-[#ac1d1e] dark:text-[#ef4444] rotate-[-2deg]">
+                WUXIA MANUSCRIPT
+            </h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#5f5e5e] dark:text-[#a1a1aa] hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</button>
+</div>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-b from-[#f1eee7] to-transparent h-4 translate-y-full pointer-events-none"></div>
+</header>
+<main class="pt-32 pb-40 px-6 max-w-5xl mx-auto min-h-screen">
+<!-- Hero Section: The Manuscript Card -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<!-- Left Side: Calligraphic Metadata -->
+<div class="hidden md:flex md:col-span-1 flex-col items-center gap-8 pt-12">
+<div class="writing-vertical font-headline font-black text-primary text-4xl opacity-20 select-none">
+                    DIAMONDS
+                </div>
+<div class="w-px h-32 bg-outline-variant opacity-30"></div>
+<div class="writing-vertical font-label italic text-secondary tracking-widest uppercase text-sm">
+                    First Strike
+                </div>
+</div>
+<!-- Center: The Ace Card (The "Living Scroll") -->
+<div class="md:col-span-7 relative group">
+<div class="relative bg-surface-container-lowest rice-paper-texture p-8 md:p-12 ink-bleed-shadow border-l-[12px] border-primary">
+<!-- Card Header -->
+<div class="flex justify-between items-start mb-16">
+<div class="flex flex-col items-center">
+<span class="font-headline font-black text-5xl text-primary leading-none">A</span>
+<span class="material-symbols-outlined text-primary text-3xl mt-2" data-icon="pentagon" style="font-variation-settings: 'FILL' 1;">pentagon</span>
+</div>
+<div class="text-right">
+<p class="font-label text-xs uppercase tracking-[0.2em] text-tertiary mb-1">Clan of the Red Dart</p>
+<p class="font-headline font-bold text-lg text-on-surface">血镖派</p>
+</div>
+</div>
+<!-- Main Visual -->
+<div class="relative aspect-[3/4] w-full mb-12 overflow-hidden bg-surface-container-low">
+<img alt="A sharp metallic flying dart hitting paper with red ink splatters" class="w-full h-full object-cover mix-blend-multiply opacity-90" data-alt="A sharp metallic flying dart hitting paper with red ink splatters" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLOPVU6j5H7cIMQxqovMf45QoT4GkHU5q72b4ptWIF8bill_0HEp4xD7TWtzrkoj7j3aDPl7sVo0H00ZsGJofD4XCxouo6qGCfYsinYOTKDw7nLpbuIweMUCymHc-KlKiYpLDTBagBef50JgeEaAAe45XzWgyzYRtC8bMOMkivn46lk_nQ2L7QegEt4EicnrZOqorOP0XaOdIa0nlYc4qei0yu88OQ6Om8fRgc-trBA-K15H7Xu9yNx3f0itAmbzIgJ_wUU1znarw"/>
+<!-- Overlay Decorative Element -->
+<div class="absolute inset-0 pointer-events-none border-[24px] border-surface-container-lowest opacity-40"></div>
+<!-- Floating Seal -->
+<div class="absolute bottom-6 right-6 w-16 h-16 bg-primary flex items-center justify-center rotate-3 shadow-lg">
+<span class="text-on-primary font-headline font-black text-2xl">血</span>
+</div>
+</div>
+<!-- Card Footer -->
+<div class="flex justify-between items-end">
+<div class="max-w-[70%]">
+<h2 class="font-headline font-black text-3xl mb-4 italic tracking-tight">血镖图腾 (Red Dart Totem)</h2>
+<p class="font-body italic text-xl text-secondary leading-relaxed">
+                                "Striking unseen, leaving only the shadow."
+                            </p>
+</div>
+<div class="flex flex-col items-center rotate-180">
+<span class="font-headline font-black text-5xl text-primary leading-none opacity-20">A</span>
+<span class="material-symbols-outlined text-primary text-3xl mt-2 opacity-20" data-icon="pentagon" style="font-variation-settings: 'FILL' 1;">pentagon</span>
+</div>
+</div>
+</div>
+<!-- Decorative Brush Stroke Background -->
+<div class="absolute -z-10 -top-8 -right-8 w-64 h-64 bg-primary opacity-[0.03] blur-3xl rounded-full"></div>
+</div>
+<!-- Right Side: Narrative & Actions -->
+<div class="md:col-span-4 flex flex-col gap-12 pt-4">
+<div class="space-y-6">
+<div class="inline-block bg-primary px-4 py-1">
+<span class="text-on-primary font-label text-xs uppercase tracking-widest font-bold">Legendary Scroll</span>
+</div>
+<h3 class="font-headline font-black text-4xl uppercase tracking-tighter leading-none text-on-surface">
+                        The Ink of<br/>Inevitable Fate
+                    </h3>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed">
+                        The Blood Dart Clan's signature technique is captured here. Each Ace represents a singular focus of Qi, manifested as a physical strike that ignores the armor of the mundane world. To hold this manuscript is to master the hidden trajectory.
+                    </p>
+</div>
+<!-- Action Button -->
+<button class="group relative w-full bg-primary text-on-primary py-6 px-8 flex items-center justify-between transition-all duration-300 hover:bg-surface-tint active:scale-95">
+<span class="font-headline font-bold text-xl uppercase tracking-widest">Collect Manuscript</span>
+<span class="material-symbols-outlined text-3xl group-hover:translate-x-2 transition-transform" data-icon="auto_stories">auto_stories</span>
+</button>
+<!-- Technical Stats (Asymmetric Layout) -->
+<div class="grid grid-cols-2 gap-4 border-t border-outline-variant pt-8">
+<div>
+<p class="font-label text-xs text-tertiary uppercase mb-2">Technique Type</p>
+<p class="font-headline font-bold text-on-surface">Aggressive / Speed</p>
+</div>
+<div>
+<p class="font-label text-xs text-tertiary uppercase mb-2">Cinnabar Intensity</p>
+<p class="font-headline font-bold text-primary">Vibrant Ink</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Related Manuscripts (Bentoish Grid) -->
+<section class="mt-32">
+<div class="flex items-center gap-4 mb-12">
+<h4 class="font-headline font-black text-2xl uppercase italic">The Clan Archives</h4>
+<div class="flex-grow h-px bg-outline-variant opacity-30"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Archive Item 1 -->
+<div class="bg-surface-container p-6 relative group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="brush">brush</span>
+<span class="font-label text-xs text-tertiary uppercase">02 / 52</span>
+</div>
+<h5 class="font-headline font-bold text-lg mb-2">Splattered Shadow</h5>
+<p class="font-body text-sm text-secondary italic">The path of the dart is never straight.</p>
+</div>
+<!-- Archive Item 2 -->
+<div class="bg-surface-container p-6 relative group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="palette">palette</span>
+<span class="font-label text-xs text-tertiary uppercase">03 / 52</span>
+</div>
+<h5 class="font-headline font-bold text-lg mb-2">Crimson Void</h5>
+<p class="font-body text-sm text-secondary italic">Silence before the impact.</p>
+</div>
+<!-- Archive Item 3 -->
+<div class="bg-surface-container p-6 relative group cursor-pointer hover:bg-surface-container-high transition-colors">
+<div class="flex justify-between items-start mb-8">
+<span class="material-symbols-outlined text-primary" data-icon="fortress">fort</span>
+<span class="font-label text-xs text-tertiary uppercase">04 / 52</span>
+</div>
+<h5 class="font-headline font-bold text-lg mb-2">Gate of Seals</h5>
+<p class="font-body text-sm text-secondary italic">Locked by the master's hand.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 h-24 bg-[#fcf9f2] dark:bg-[#1a1a1a]">
+<div class="absolute top-0 left-0 w-full bg-gradient-to-t from-[#f1eee7] to-transparent h-6 -translate-y-full pointer-events-none"></div>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="playing_cards">playing_cards</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Deck</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="groups">groups</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Clans</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] font-bold active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Manuscript</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-[#a1a1aa] hover:text-[#ac1d1e] dark:hover:text-[#ef4444] active:translate-y-[-2px] transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-['Newsreader'] italic text-xs mt-1">Lore</span>
+</a>
+</nav>
+</body></html>

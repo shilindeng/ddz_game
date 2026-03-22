@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;900&amp;family=Newsreader:ital,wght@0,300;0,500;1,400;1,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "on-error-container": "#93000a",
+              "surface-container": "#f1eee7",
+              "primary-fixed": "#ffdad6",
+              "outline-variant": "#e8bcb6",
+              "tertiary-fixed": "#e3e2e2",
+              "on-secondary-fixed-variant": "#474747",
+              "secondary": "#5f5e5e",
+              "on-tertiary-container": "#f6f5f5",
+              "surface-container-highest": "#e5e2db",
+              "on-secondary": "#ffffff",
+              "surface-container-high": "#ebe8e1",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-bright": "#fcf9f2",
+              "on-error": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#f3f0e9",
+              "error": "#ba1a1a",
+              "tertiary-container": "#707070",
+              "surface-tint": "#b52424",
+              "surface": "#fcf9f2",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#fff3f1",
+              "on-primary": "#ffffff",
+              "surface-dim": "#dcdad3",
+              "error-container": "#ffdad6",
+              "secondary-fixed": "#e4e2e1",
+              "tertiary": "#575858",
+              "surface-variant": "#e5e2db",
+              "primary-container": "#cf3833",
+              "primary": "#ac1d1e",
+              "on-background": "#1c1c18",
+              "secondary-container": "#e4e2e1",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-surface-variant": "#5e3f3b",
+              "on-primary-fixed": "#410003",
+              "background": "#fcf9f2",
+              "inverse-primary": "#ffb4ac",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-secondary-fixed": "#1b1c1c",
+              "surface-container-low": "#f6f3ec",
+              "on-secondary-container": "#656464",
+              "on-primary-fixed-variant": "#92030f",
+              "inverse-surface": "#31312c"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0", "lg": "0", "xl": "0", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ink-bleed {
+            box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.08);
+        }
+        .brush-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100 Q 20 80 50 90 T 100 70 V 100 H 0 Z' fill='%23f1eee7' opacity='0.5'/%3E%3C/svg%3E");
+        }
+        .xuan-texture {
+            background-image: radial-gradient(#e5e2db 0.5px, transparent 0.5px);
+            background-size: 4px 4px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen overflow-hidden flex flex-col">
+<!-- TopAppBar -->
+<nav class="bg-[#fcf9f2] dark:bg-[#1a1a1a] docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#e01111] cursor-pointer" data-icon="menu">menu</span>
+</div>
+<h1 class="text-2xl font-black text-[#ac1d1e] italic font-epilogue font-bold tracking-widest uppercase">墨魂战纪</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#e01111] cursor-pointer" data-icon="history">history</span>
+</div>
+</div>
+<div class="bg-gradient-to-b from-[#f1eee7] to-transparent h-4"></div>
+</nav>
+<!-- Main Victory Canvas -->
+<main class="flex-grow relative flex flex-col items-center justify-center px-6 pt-12 pb-24 xuan-texture">
+<!-- Dragon Ink Splash Background -->
+<div class="absolute inset-0 pointer-events-none opacity-20 overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150%] h-[150%] rotate-12">
+<div class="absolute inset-0 bg-gradient-to-tr from-transparent via-on-surface to-transparent opacity-30 blur-3xl"></div>
+<!-- Abstract Ink Stroke Representation -->
+<svg class="w-full h-full text-on-surface" fill="currentColor" viewbox="0 0 800 600">
+<path d="M100,500 C200,450 400,550 600,300 S750,100 700,50 C650,20 500,200 300,350 S50,550 100,500"></path>
+</svg>
+</div>
+<!-- Gold Ink Highlight -->
+<div class="absolute top-1/3 right-0 w-96 h-96 bg-gradient-to-br from-[#d4af37] to-transparent opacity-40 blur-2xl"></div>
+</div>
+<!-- The Victory Seal -->
+<div class="relative z-10 flex flex-col items-center mb-16">
+<div class="relative group">
+<!-- Cinnabar Stamp Background -->
+<div class="w-32 h-32 bg-primary flex items-center justify-center transform -rotate-3 border-4 border-primary shadow-2xl overflow-hidden relative">
+<div class="absolute inset-0 border-[6px] border-on-primary/20 m-1"></div>
+<span class="text-7xl font-headline text-on-primary font-black select-none">胜</span>
+</div>
+<!-- Decorative Ink Drops -->
+<div class="absolute -bottom-4 -right-4 w-8 h-8 bg-on-surface transform rotate-45 opacity-80"></div>
+<div class="absolute -top-2 -left-2 w-4 h-4 bg-primary transform rotate-12"></div>
+</div>
+<div class="mt-8 text-center">
+<h2 class="font-headline text-4xl font-black tracking-tighter uppercase italic text-on-surface-variant transform skew-x-[-12deg]">Victory Attained</h2>
+<div class="w-32 h-[2px] bg-primary mx-auto mt-2 opacity-50"></div>
+</div>
+</div>
+<!-- Scoreboard - Bento Card Style -->
+<div class="relative z-10 w-full max-w-sm space-y-6">
+<div class="bg-surface-container-low border-l-4 border-primary p-6 ink-bleed relative overflow-hidden">
+<div class="absolute top-0 right-0 p-2 opacity-10">
+<span class="material-symbols-outlined text-6xl" data-icon="token">token</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<p class="font-label text-xs uppercase tracking-widest text-secondary font-bold">Reward Gained</p>
+<h3 class="font-headline text-3xl text-on-surface mt-1">银两壹仟伍佰</h3>
+</div>
+<div class="text-right">
+<span class="font-headline text-4xl text-primary font-black">+1500</span>
+</div>
+</div>
+<div class="mt-4 flex gap-2">
+<span class="text-[10px] font-label px-2 py-0.5 bg-surface-variant text-on-surface-variant border border-outline-variant/30">RANK: GRANDMASTER</span>
+<span class="text-[10px] font-label px-2 py-0.5 bg-primary-container text-on-primary-container">MVP</span>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-4 border border-outline-variant/20">
+<p class="font-label text-[10px] uppercase text-secondary">Enemy Slain</p>
+<p class="font-headline text-2xl">拾贰</p>
+</div>
+<div class="bg-surface-container p-4 border border-outline-variant/20">
+<p class="font-label text-[10px] uppercase text-secondary">Damage dealt</p>
+<p class="font-headline text-2xl">捌万肆</p>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="relative z-10 mt-12 flex flex-col w-full max-w-sm gap-4">
+<button class="w-full bg-primary text-on-primary py-4 px-8 font-headline text-lg font-bold flex items-center justify-between group hover:bg-surface-tint transition-all duration-300">
+<span>再战一局</span>
+<span class="material-symbols-outlined group-hover:translate-x-2 transition-transform" data-icon="swords">swords</span>
+</button>
+<button class="w-full bg-transparent border-b-2 border-on-surface text-on-surface py-4 px-8 font-label italic text-lg flex items-center justify-between hover:bg-on-surface/5 transition-all">
+<span>飞鸽传书</span>
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center pb-8 pt-4 px-4 bg-[#fcf9f2]/90 dark:bg-[#1a1a1a]/90 backdrop-blur-sm shadow-[0_-10px_30px_rgba(0,0,0,0.04)] border-t border-[#936e69]/20">
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] p-2 hover:bg-[#f1eee7] dark:hover:bg-[#2a2a2a] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="temple_buddhist">temple_buddhist</span>
+<span class="font-newsreader italic text-xs">道场</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] p-2 hover:bg-[#f1eee7] dark:hover:bg-[#2a2a2a] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="exercise">exercise</span>
+<span class="font-newsreader italic text-xs">武学</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#ac1d1e] bg-[#ac1d1e]/5 p-2 transition-all scale-95" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+<span class="font-newsreader italic text-xs">藏经</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] p-2 hover:bg-[#f1eee7] dark:hover:bg-[#2a2a2a] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="night_shelter">night_shelter</span>
+<span class="font-newsreader italic text-xs">客栈</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#5f5e5e] p-2 hover:bg-[#f1eee7] dark:hover:bg-[#2a2a2a] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="self_improvement">self_improvement</span>
+<span class="font-newsreader italic text-xs">静修</span>
+</a>
+</nav>
+<!-- Texture Overlay for "Living Scroll" Feel -->
+<div class="fixed inset-0 pointer-events-none opacity-[0.03] bg-[url('https://www.transparenttextures.com/patterns/rice-paper.png')] z-[60]"></div>
+</body></html>

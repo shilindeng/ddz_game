@@ -1,0 +1,1 @@
+import "./doudizhu.selftest.mjs";

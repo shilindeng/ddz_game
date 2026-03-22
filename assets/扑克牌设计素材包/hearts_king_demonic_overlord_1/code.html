@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1b1c1c",
+              "secondary-fixed": "#e4e2e1",
+              "on-error": "#ffffff",
+              "on-primary-fixed": "#410003",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "tertiary-container": "#707070",
+              "secondary-container": "#e4e2e1",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f3f0e9",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "primary-container": "#cf3833",
+              "surface-container-high": "#ebe8e1",
+              "on-background": "#1c1c18",
+              "surface-dim": "#dcdad3",
+              "surface-container-low": "#f6f3ec",
+              "secondary": "#5f5e5e",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-container": "#656464",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#5e3f3b",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-variant": "#e5e2db",
+              "on-tertiary": "#ffffff",
+              "background": "#fcf9f2",
+              "surface-container-highest": "#e5e2db",
+              "tertiary-fixed": "#e3e2e2",
+              "on-primary-container": "#fff3f1",
+              "surface-tint": "#b52424",
+              "inverse-primary": "#ffb4ac",
+              "outline-variant": "#e8bcb6",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-container": "#f6f5f5",
+              "on-surface": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "inverse-surface": "#31312c",
+              "tertiary": "#575858",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "surface": "#fcf9f2"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.ink-bleed-shadow {
+    box-shadow: 0 20px 50px -10px rgba(28, 28, 24, 0.08)
+    }
+.xuan-paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBl1M4NXgz1xUNZvxcYN6cs6dra_knxwu5liDees-kWkDpA-5RBd6LCQ2Gr1AOl58mUBxCv10516fALC01pLSnF-CduC8_LBnO_FpJMssTwTN5cCT4lf_9p5_2K-BWXWn4VtyQfTVuENAeqYyEqpeXNzyQ-DYCujv4XuI9NuBMmKIK0dvwoZmk-ZZ_71QnoEI4Tpp4XJzdf482VFJL2JMtVsHgNXEzjE7CLKI0wMMsXoOODK1aVDABRO17FMyYgJbpqXmEBQMTeIao)
+    }
+.vertical-text {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed-dim">
+<!-- Top Navigation Header -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#fcf9f2] dark:bg-stone-900">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444]">menu</span>
+<h1 class="font-headline font-bold tracking-widest text-2xl text-[#ac1d1e] dark:text-[#ef4444] tracking-tighter">墨香武林</h1>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-[#5f5e5e] dark:text-stone-400 hover:text-[#ac1d1e] transition-colors cursor-pointer">history_edu</span>
+</div>
+</header>
+<!-- Content Canvas -->
+<main class="min-h-screen pt-24 pb-32 px-6 flex flex-col items-center justify-center">
+<!-- The Card: Hearts King (Demonic Overlord) -->
+<div class="relative w-full max-w-[420px] aspect-[2/3] bg-surface-container-lowest xuan-paper-texture border border-outline-variant/20 ink-bleed-shadow flex flex-col p-8 overflow-hidden">
+<!-- Corner Indices -->
+<div class="absolute top-6 left-6 flex flex-col items-center gap-1">
+<span class="font-headline text-5xl font-black text-primary leading-none">K</span>
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<div class="absolute bottom-6 right-6 flex flex-col items-center gap-1 rotate-180">
+<span class="font-headline text-5xl font-black text-primary leading-none">K</span>
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">filter_vintage</span>
+</div>
+<!-- Background Calligraphic Ghosting -->
+<div class="absolute -right-4 top-1/4 opacity-5 pointer-events-none">
+<span class="vertical-text font-headline text-[12rem] font-black text-primary tracking-tighter">魔</span>
+</div>
+<!-- Center Artwork Container -->
+<div class="flex-1 relative mt-12 mb-12 flex items-center justify-center">
+<!-- Decorative Frame Fragment -->
+<div class="absolute inset-0 border-[12px] border-surface-variant/30 mask-brush-edges"></div>
+<div class="w-full h-full relative z-10 overflow-hidden">
+<img alt="Demonic overlord in red ink wash style" class="w-full h-full object-cover grayscale brightness-90 mix-blend-multiply opacity-90 contrast-125" data-alt="Vibrant cinnabar ink portrait of a powerful demonic overlord gathering chi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3dDwFYn7GSc1wsodoIqch4R13NBGQ6gUKpOc3u7JlzJHL_4W71vmGN4wCG2xSUIUbAD26ur7c8MPi_6VihFubm03OHJ_AggxuqQJ9lFnGPEhDtTUA4_KQbxfvm3tHbI3wRMGfXRnwxyC6gz1C_0eM0ozUeBL8qvjHQw6NYU4zKRFdzMSIza2kUg_XXyT-pJoSapyNUJ7-iiVhr78_jnazjcT9UDtIxFt67fEVqHBCskPYZJl2lUJbzZHTKyLClub_TZuLx_c9hjg"/>
+<!-- Overlay Glow -->
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 via-transparent to-transparent"></div>
+</div>
+</div>
+<!-- Bottom Information Area -->
+<div class="relative z-20 flex flex-col items-center gap-4">
+<div class="text-center space-y-1">
+<h2 class="font-headline text-3xl font-bold tracking-tight text-on-surface">DEMON LORD</h2>
+<p class="font-body italic text-secondary text-lg">Element: Cinnabar Fire</p>
+</div>
+<!-- Action Button: COLLECT SCROLL -->
+<button class="bg-primary text-on-primary px-10 py-4 font-headline text-sm font-bold tracking-widest transition-all active:scale-95 flex items-center gap-3">
+                    COLLECT SCROLL
+                    <span class="material-symbols-outlined text-sm">auto_stories</span>
+</button>
+</div>
+<!-- Asymmetric Ink Splash Decor -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+</div>
+<!-- Meta Information / Legend -->
+<div class="mt-16 w-full max-w-[420px] flex justify-between items-start opacity-60 px-2">
+<div class="flex flex-col gap-1">
+<p class="font-body text-xs uppercase tracking-widest text-secondary font-bold">Rarity</p>
+<p class="font-label italic text-primary">Mythic Eternal</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<p class="font-body text-xs uppercase tracking-widest text-secondary font-bold">Series</p>
+<p class="font-label italic text-on-surface-variant">The Living Scroll VII</p>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2] dark:bg-stone-900">
+<!-- 卷轴 (Scrolls) - Active -->
+<div class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] scale-110 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-newsreader italic text-xs">卷轴</span>
+</div>
+<!-- 绝学 (Techniques) -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined">cyclone</span>
+<span class="font-newsreader italic text-xs">绝学</span>
+</div>
+<!-- 集市 (Market) -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-newsreader italic text-xs">集市</span>
+</div>
+<!-- 隐世 (Abode) -->
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 hover:opacity-100 transition-opacity cursor-pointer">
+<span class="material-symbols-outlined">castle</span>
+<span class="font-newsreader italic text-xs">隐世</span>
+</div>
+</nav>
+<!-- Separation Logic Gradient -->
+<div class="fixed bottom-[88px] left-0 w-full h-4 bg-gradient-to-t from-stone-200/50 to-transparent pointer-events-none"></div>
+</body></html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Newsreader:ital,wght@0,300;0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1b1c1c",
+              "secondary-fixed": "#e4e2e1",
+              "on-error": "#ffffff",
+              "on-primary-fixed": "#410003",
+              "primary-fixed-dim": "#ffb4ac",
+              "outline": "#936e69",
+              "tertiary-container": "#707070",
+              "secondary-container": "#e4e2e1",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#f3f0e9",
+              "on-error-container": "#93000a",
+              "surface-container-lowest": "#ffffff",
+              "primary-container": "#cf3833",
+              "surface-container-high": "#ebe8e1",
+              "on-background": "#1c1c18",
+              "surface-dim": "#dcdad3",
+              "surface-container-low": "#f6f3ec",
+              "secondary": "#5f5e5e",
+              "on-secondary-fixed-variant": "#474747",
+              "on-secondary-container": "#656464",
+              "primary-fixed": "#ffdad6",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#5e3f3b",
+              "on-primary-fixed-variant": "#92030f",
+              "surface-variant": "#e5e2db",
+              "on-tertiary": "#ffffff",
+              "background": "#fcf9f2",
+              "surface-container-highest": "#e5e2db",
+              "tertiary-fixed": "#e3e2e2",
+              "on-primary-container": "#fff3f1",
+              "surface-tint": "#b52424",
+              "inverse-primary": "#ffb4ac",
+              "outline-variant": "#e8bcb6",
+              "secondary-fixed-dim": "#c8c6c5",
+              "on-tertiary-container": "#f6f5f5",
+              "on-surface": "#1c1c18",
+              "surface-bright": "#fcf9f2",
+              "tertiary-fixed-dim": "#c7c6c6",
+              "primary": "#ac1d1e",
+              "on-tertiary-fixed-variant": "#464747",
+              "surface-container": "#f1eee7",
+              "inverse-surface": "#31312c",
+              "tertiary": "#575858",
+              "error": "#ba1a1a",
+              "on-primary": "#ffffff",
+              "surface": "#fcf9f2"
+            },
+            fontFamily: {
+              "headline": ["Epilogue"],
+              "body": ["Newsreader"],
+              "label": ["Newsreader"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr
+    }
+.ink-bleed-shadow {
+    box-shadow: 0 20px 50px -12px rgba(28, 28, 24, 0.08)
+    }
+.xuan-paper-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC1m1w_8gIGMT2l84Oor1A4QCw3Lcnt9YWEeB41sj4pxtT0d1H37NeIMogLkr3mY7QQKwUoqTNzy9QUur2UUr8mdIAcrSrcd2RXYS79Xq7THeKjUDtRInKLvezdff8IhVf2bjWVf_6hQwYA50XCXXb7d6EBUQ868MrHS5v9hTU2hSqcJp_0XJsTMaTyLn2h_3fQyC9Z-bNHmfEOK1CZlp-beK-ilW8w8pu0LXcuB2CnmzC5ZurXwStf3O6YbG9rQ-9oBpWUSWqfuag)
+    }
+.vertical-text {
+    writing-mode: vertical-rl
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed-dim selection:text-on-primary-fixed overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-[#fcf9f2] dark:bg-stone-900 border-none">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444] cursor-pointer active:scale-95 duration-200">menu</span>
+</div>
+<h1 class="font-epilogue font-bold tracking-widest text-2xl font-black text-[#ac1d1e] dark:text-[#ef4444] tracking-tighter">墨香武林</h1>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ac1d1e] dark:text-[#ef4444] cursor-pointer active:scale-95 duration-200">history_edu</span>
+</div>
+</header>
+<div class="fixed top-16 w-full z-40 bg-gradient-to-b from-stone-200/50 to-transparent h-4"></div>
+<main class="min-h-screen pt-24 pb-32 px-6 flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Atmospheric Background Element -->
+<div class="absolute top-20 -right-20 opacity-5 pointer-events-none select-none">
+<h2 class="text-[20rem] font-headline font-black leading-none">剑</h2>
+</div>
+<!-- The Manuscript Playing Card -->
+<div class="relative w-full max-w-md aspect-[2/3] bg-surface-container-lowest xuan-paper-texture ink-bleed-shadow border border-outline-variant/10 group">
+<!-- Card Header: Rank & Icon -->
+<div class="absolute top-8 left-8 flex flex-col items-center gap-1">
+<span class="text-6xl font-headline font-black text-on-surface leading-none -rotate-3">J</span>
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">swords</span>
+</div>
+<div class="absolute top-8 right-8 vertical-text font-label italic text-secondary tracking-widest text-sm opacity-60">
+                YOUNG SWORDSMAN MANUSCRIPT
+            </div>
+<!-- Central Portrait Section -->
+<div class="absolute inset-0 flex items-center justify-center p-12 mt-12">
+<div class="relative w-full h-full overflow-hidden">
+<img alt="ink wash portrait of young swordsman" class="w-full h-full object-contain mix-blend-multiply grayscale contrast-125" data-alt="Sharp ink wash portrait of a young agile swordsman holding a blade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHh0klYB4fb6cqKndKyCvgYqCxKBorwyq8zjIMi6hPS_BFUnJyuS8Bl8p3jrRswV0sCsP2rGV24hg-yB_3VZpqfxHLe84GxfHJJsLsltNTp38P4YepC7qnH2AIUzdG1yl_Hb3x_bhwfie1294t4hKzTL5LQ54W0J0mRZc5Fij4dIKiTi1eHmSWvGreS3vu2o3JU26g-SbspbxE8AdhElG9hc-3NSUx3N3DfI_umPImAL4HG8E99SOvNO07xgiI_gjZLhmX3g3vt0s"/>
+<!-- Decorative Ink Splatters (Simulated with gradients/shapes) -->
+<div class="absolute bottom-10 left-0 w-32 h-32 bg-on-surface/5 blur-3xl rounded-full"></div>
+</div>
+</div>
+<!-- Card Bottom: Identity & Action -->
+<div class="absolute bottom-0 left-0 w-full p-8 flex flex-col items-start gap-4">
+<div class="space-y-1">
+<h3 class="font-headline font-bold text-3xl tracking-tighter text-on-surface">BLACK INK SWORD J</h3>
+<div class="flex items-center gap-3">
+<span class="bg-primary px-3 py-0.5 text-on-primary font-headline text-xs tracking-widest uppercase">Rank S</span>
+<p class="font-label italic text-secondary text-sm tracking-wide">Agility: Superior</p>
+</div>
+</div>
+<!-- Signature Action Button -->
+<button class="w-full bg-primary text-on-primary py-4 px-6 font-headline font-bold text-center tracking-widest active:scale-[0.98] transition-all hover:bg-surface-tint flex justify-between items-center group/btn">
+<span>COLLECT MANUSCRIPT</span>
+<span class="material-symbols-outlined text-xl group-hover/btn:translate-x-1 transition-transform">arrow_right_alt</span>
+</button>
+</div>
+<!-- Corner Seal Decor -->
+<div class="absolute bottom-24 right-8 w-10 h-10 bg-primary flex items-center justify-center text-on-primary font-headline font-black text-xl rotate-3 shadow-lg">
+<span>墨</span>
+</div>
+</div>
+<!-- Editorial Metadata Below Card -->
+<div class="mt-12 w-full max-w-md text-center">
+<p class="font-label italic text-secondary-fixed-dim leading-relaxed text-balance">
+                "His blade is but a single stroke of charcoal upon the white void of the battlefield."
+            </p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#fcf9f2] dark:bg-stone-900 border-none">
+<div class="flex flex-col items-center justify-center text-[#ac1d1e] dark:text-[#ef4444] scale-110 cursor-pointer transition-opacity">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-newsreader italic text-xs">卷轴</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 cursor-pointer hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">cyclone</span>
+<span class="font-newsreader italic text-xs">绝学</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 cursor-pointer hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-newsreader italic text-xs">集市</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#5f5e5e] dark:text-stone-500 opacity-70 cursor-pointer hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined">castle</span>
+<span class="font-newsreader italic text-xs">隐世</span>
+</div>
+</nav>
+<div class="fixed bottom-16 left-0 w-full z-40 bg-gradient-to-t from-stone-200/50 to-transparent h-4 pointer-events-none"></div>
+</body></html>
